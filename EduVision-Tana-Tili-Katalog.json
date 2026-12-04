@@ -1,0 +1,1091 @@
+{
+  "source": {
+    "title": "Tana tili (harakatlardan fikrni qanday o'qish mumkin)",
+    "author": "Allan Pease (Allan Piz)",
+    "edition": "Toshkent: G'afur G'ulom, 2015, 200 bet",
+    "translators": ["M.J. Rajabov", "X.X. Rajabova"],
+    "project": "EduVision AI — auditoriya Computer Vision + Mental Health AI"
+  },
+  "core_rules": [
+    {
+      "id": "R1",
+      "name": "Majmu qoidasi",
+      "rule": "Bitta imo-ishorani alohida hukm qilma. So'zlar, gaplar va tinish belgilari kabi majmu bilan o'qi.",
+      "eduvision": "Emotion/attention alert faqat multi-signal + time-window bilan (masalan 3 kun ketma-ket yoki 5+ dars)."
+    },
+    {
+      "id": "R2",
+      "name": "Kongruentlik",
+      "rule": "So'z va tana mos kelmasa, odam noverbalga ishonadi (noverbal ~5x kuchliroq axborot).",
+      "eduvision": "Audio (sillabus mosligi) + video (diqqat/stress) ziddiyatini alohida flag qil."
+    },
+    {
+      "id": "R3",
+      "name": "Kontekst",
+      "rule": "Sovuqda qo'l/oyoq chalish ≠ himoya; stul noqulayligi ≠ norozilik.",
+      "eduvision": "Room temp, dars turi, kamera burchagi, gavjumlik kontekst feature sifatida."
+    },
+    {
+      "id": "R4",
+      "name": "Madaniyat",
+      "rule": "OK, V, bosh barmoq, nigoh davomiyligi millatga bog'liq.",
+      "eduvision": "O'zbekiston auditoriyasi uchun lokal kalibrlash majburiy."
+    },
+    {
+      "id": "R5",
+      "name": "Maqom ↔ imo boyligi",
+      "rule": "Ijtimoiy/kasbiy mavqe yuqori → so'z boyligi ↑, imo-ishora soni ↓.",
+      "eduvision": "O'qituvchi vs talaba baseline alohida."
+    },
+    {
+      "id": "R6",
+      "name": "Yosh ↔ aniqlik",
+      "rule": "Bolada yolg'on ochiq (og'izni yopish); kattada noziklashadi, lekin ildiz saqlanadi.",
+      "eduvision": "OTM talabalari uchun nozik mikro-harakatlar (qo'l-yuz) muhim."
+    },
+    {
+      "id": "R7",
+      "name": "Birinchi taassurot",
+      "rule": "Inson haqidagi fikrning ~90% i muloqotning birinchi ~90 soniyasida shakllanadi.",
+      "eduvision": "Dars boshidagi 90s window: kirish intizomi + diqqat baseline."
+    },
+    {
+      "id": "R8",
+      "name": "Mehrabian / Birdwhistell",
+      "rule": "Verbal ~7%, ovoz ~38%, noverbal ~55% (Mehrabian); boshqa tadqiqotda noverbal ~65%.",
+      "eduvision": "Faqat Face Emotion yetarli emas — posture + gaze + micro-gestures qo'sh."
+    }
+  ],
+  "zones": {
+    "intimate_cm": [15, 46],
+    "personal_cm": [46, 120],
+    "social_cm": [120, 360],
+    "public_cm": [360, null],
+    "eduvision_note": "Auditoriya kamera masofasi jamoat/ijtimoiy zonada; talaba-talaba yaqinligi shaxsiy/intim. Pair clustering uchun foydali."
+  },
+  "signals": [
+    {
+      "id": "S001",
+      "chapter": 1,
+      "name_uz": "Yelkani qisish",
+      "name_en": "shoulder_shrug",
+      "meaning": "Bilmaslik / tushunmaslik",
+      "cluster": ["raised_shoulders", "raised_eyebrows"],
+      "valence": "uncertain",
+      "eduvision_map": ["neutral", "confused"],
+      "cv_detectable": "partial",
+      "cv_notes": "Yelka chiziqlari + qosh; 4K da orqa qatorda qiyin"
+    },
+    {
+      "id": "S002",
+      "chapter": 1,
+      "name_uz": "Bosh bilan tasdiq (silkitish)",
+      "name_en": "head_nod",
+      "meaning": "Ha / rozilik (ko'p madaniyatlarda tug'ma)",
+      "valence": "positive",
+      "eduvision_map": ["focused", "engaged"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S003",
+      "chapter": 1,
+      "name_uz": "Boshni inkor chayqash",
+      "name_en": "head_shake",
+      "meaning": "Yo'q / norozilik",
+      "valence": "negative",
+      "eduvision_map": ["disengaged", "resistant"],
+      "cv_detectable": "yes",
+      "warning": "So'zda 'ha' + bosh chayqash = yashirin e'tiroz"
+    },
+    {
+      "id": "S004",
+      "chapter": 1,
+      "name_uz": "OK / barmoq doirasi",
+      "name_en": "ok_sign",
+      "meaning": "AQSh/EN: hammasi joyida; Fransiya: nol; Yaponiya: pul",
+      "valence": "culture_dependent",
+      "cv_detectable": "hard",
+      "eduvision_map": null
+    },
+    {
+      "id": "S005",
+      "chapter": 1,
+      "name_uz": "Bosh barmoq yuqoriga",
+      "name_en": "thumbs_up",
+      "meaning": "OK / mashina to'xtatish / ba'zan haqorat (madaniyatga bog'liq)",
+      "valence": "culture_dependent",
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S006",
+      "chapter": 1,
+      "name_uz": "V belgisi",
+      "name_en": "v_sign",
+      "meaning": "G'alaba (kaft ichkariga) yoki haqorat (UK/AU, kaft tashqariga)",
+      "valence": "culture_dependent",
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S007",
+      "chapter": 1,
+      "name_uz": "Tanqidiy baholash majmui",
+      "name_en": "critical_evaluation_cluster",
+      "meaning": "Fikrga qo'shilmayapti",
+      "cluster": ["index_on_cheek", "finger_near_mouth", "thumb_under_chin", "legs_crossed", "arm_across_body", "head_chin_down"],
+      "valence": "negative",
+      "eduvision_map": ["skeptical", "disengaged"],
+      "cv_detectable": "partial",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S008",
+      "chapter": 1,
+      "name_uz": "Iyagi past + qo'l ko'krakda (auditoriyada)",
+      "name_en": "chin_down_arms_crossed",
+      "meaning": "Ma'lumot o'tmayapti; ma'ruzachi o'zgartirishi kerak",
+      "valence": "negative",
+      "eduvision_map": ["fatigued", "disengaged", "bored"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical",
+      "eduvision_use": "O'qituvchi live dashboard: auditoriya engagement drop alert"
+    },
+    {
+      "id": "S009",
+      "chapter": 1,
+      "name_uz": "Yolg'on yoshga qarab o'zgarishi",
+      "name_en": "deception_age_progression",
+      "meaning": "5y: og'izni qo'l bilan yopish; o'smir: og'iz atrofini yengil ishqalash; katta: burniga tegish / boshqa mikro",
+      "valence": "deceptive_or_doubt",
+      "eduvision_map": ["stressed", "uncertain"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S010",
+      "chapter": 2,
+      "name_uz": "Intim hudud buzilishi",
+      "name_en": "intimate_zone_invasion",
+      "meaning": "Yurak ↑, adrenalin, jang/qochish tayyorgarligi (begona bo'lsa)",
+      "valence": "stress",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "yes_via_proximity",
+      "eduvision_use": "Talabalar orasidagi anormal yaqinlashuv / bosim"
+    },
+    {
+      "id": "S011",
+      "chapter": 2,
+      "name_uz": "Lift/transport zichlik qoidalari",
+      "name_en": "crowded_space_rules",
+      "meaning": "Gapirma, tik qarama, ifodasiz yuz, kitob o'qi, harakat kam — bu baxtsizlik emas",
+      "valence": "neutral_coping",
+      "eduvision_map": ["neutral"],
+      "warning": "False positive: ifodasiz yuzni depressiya deb olish xato"
+    },
+    {
+      "id": "S012",
+      "chapter": 3,
+      "name_uz": "Ochiq kaft yuqoriga",
+      "name_en": "palm_up",
+      "meaning": "Halollik, iltimos, tahdidsiz",
+      "valence": "positive_open",
+      "eduvision_map": ["open", "teacher_open"],
+      "cv_detectable": "hard_from_back",
+      "eduvision_use": "O'qituvchi ochiqlik KPI (old kamera bo'lsa)"
+    },
+    {
+      "id": "S013",
+      "chapter": 3,
+      "name_uz": "Kaft pastga",
+      "name_en": "palm_down",
+      "meaning": "Buyruq / ustunlik ohangi",
+      "valence": "dominant",
+      "eduvision_map": ["teacher_authoritative"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S014",
+      "chapter": 3,
+      "name_uz": "Ko'rsatkich barmoq bilan ko'rsatish",
+      "name_en": "pointing_finger",
+      "meaning": "Majburlash; tinglovchiga g'ash",
+      "valence": "aggressive",
+      "eduvision_map": ["teacher_aggressive"],
+      "cv_detectable": "partial",
+      "eduvision_use": "O'qituvchi intizom/stil monitoring"
+    },
+    {
+      "id": "S015",
+      "chapter": 3,
+      "name_uz": "Ustunlik qo'l siqish",
+      "name_en": "dominant_handshake",
+      "meaning": "Kaft pastga aylantirilgan — bosim",
+      "valence": "dominant",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S016",
+      "chapter": 3,
+      "name_uz": "Itoat qo'l siqish",
+      "name_en": "submissive_handshake",
+      "meaning": "Kaft yuqoriga",
+      "valence": "submissive",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S017",
+      "chapter": 3,
+      "name_uz": "Teng qo'l siqish",
+      "name_en": "equal_handshake",
+      "meaning": "Vertikal kaftlar",
+      "valence": "equal",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S018",
+      "chapter": 3,
+      "name_uz": "Qo'lqop usuli (ikki qo'l)",
+      "name_en": "glove_handshake",
+      "meaning": "Siyosiy ishonch namoyishi; faqat tanishlarga",
+      "valence": "forced_warmth",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S019",
+      "chapter": 3,
+      "name_uz": "O'lik baliq qo'l siqish",
+      "name_en": "dead_fish_handshake",
+      "meaning": "Beparvolik / zaif taassurot",
+      "valence": "negative",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S020",
+      "chapter": 4,
+      "name_uz": "Kaftlarni ishqalash",
+      "name_en": "palm_rubbing",
+      "meaning": "Ijobiy natijani kutish; tez = shoshilinch kutish; sekin = ayyorlik hissi mumkin; sovuqda = muzlash",
+      "valence": "context_dependent",
+      "eduvision_map": ["anticipatory", "stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S021",
+      "chapter": 4,
+      "name_uz": "Bosh barmoqni ko'rsatkichga ishqalash",
+      "name_en": "thumb_index_rub_money",
+      "meaning": "Pul / foyda kutish",
+      "valence": "instrumental",
+      "cv_detectable": "hard"
+    },
+    {
+      "id": "S022",
+      "chapter": 4,
+      "name_uz": "Barmoqlar chirmashishi",
+      "name_en": "interlocked_fingers",
+      "meaning": "Salbiy / halsalasi pir; balandroq ushlansa kuchliroq negativ",
+      "valence": "negative",
+      "eduvision_map": ["stressed", "frustrated"],
+      "cv_detectable": "partial",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S023",
+      "chapter": 4,
+      "name_uz": "Nayzasimon qo'llar yuqoriga",
+      "name_en": "steepling_up",
+      "meaning": "O'ziga ishonch; gapirayotganda ko'p; rahbar/yurist/hisobchi",
+      "valence": "confident",
+      "eduvision_map": ["teacher_confident"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S024",
+      "chapter": 4,
+      "name_uz": "Nayzasimon qo'llar pastga",
+      "name_en": "steepling_down",
+      "meaning": "Ishonch + tinglash; ayollarda yuqoriga ko'proq",
+      "valence": "confident_listening",
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S025",
+      "chapter": 4,
+      "name_uz": "Qo'llarni orqaga qo'yish",
+      "name_en": "hands_behind_back",
+      "meaning": "O'ziga ishonch / ustunlik (qirollik, direktor, ofitser)",
+      "valence": "dominant_confident",
+      "eduvision_map": ["teacher_authority_walk"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S026",
+      "chapter": 4,
+      "name_uz": "Orqada bilakni ushlash",
+      "name_en": "wrist_grip_behind",
+      "meaning": "O'zini ushlashga urinish; kuchliroq stress",
+      "valence": "self_control_stress",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S027",
+      "chapter": 4,
+      "name_uz": "Bosh barmoq urg'usi / cho'ntakda bosh barmoq",
+      "name_en": "thumbs_protruding",
+      "meaning": "Ustunlik, o'zini ko'rsatish; ayollarga g'ash bo'lishi mumkin",
+      "valence": "dominant",
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S028",
+      "chapter": 5,
+      "name_uz": "Og'izni qo'l bilan himoya",
+      "name_en": "mouth_cover",
+      "meaning": "Gapirayotganda: o'zi yolg'on/shubha; tinglayotganda: sizga ishonmayapti",
+      "valence": "deception_or_doubt",
+      "eduvision_map": ["stressed", "skeptical"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical"
+    },
+    {
+      "id": "S029",
+      "chapter": 5,
+      "name_uz": "Burunga tegish",
+      "name_en": "nose_touch",
+      "meaning": "Og'iz yopishning niqobi; aldov/shubha; oddiy qichishishdan farq: yengil tezkor tegish",
+      "valence": "deception_or_doubt",
+      "eduvision_map": ["stressed", "uncertain"],
+      "cv_detectable": "yes",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S030",
+      "chapter": 5,
+      "name_uz": "Qovoqlarni ishqalash",
+      "name_en": "eye_rub",
+      "meaning": "Ko'rmaslik istagi; yolg'on/shubha; erkak: kuchli + polga; ayol: nozik + shipga",
+      "valence": "avoidance",
+      "eduvision_map": ["fatigued", "stressed", "disengaged"],
+      "cv_detectable": "yes",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S031",
+      "chapter": 5,
+      "name_uz": "Quloqni ishqalash/qashlash",
+      "name_en": "ear_rub",
+      "meaning": "Eshitmaslik istagi; yetarli eshitdim, gapirishni xohlayman",
+      "valence": "resistance",
+      "eduvision_map": ["disengaged", "impatient"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S032",
+      "chapter": 5,
+      "name_uz": "Bo'yinni qashlash",
+      "name_en": "neck_scratch",
+      "meaning": "Shubha: 'fikringizga ishonchim yo'q' (ko'pincha ~5 marta)",
+      "valence": "doubt",
+      "eduvision_map": ["uncertain", "stressed"],
+      "cv_detectable": "yes",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S033",
+      "chapter": 5,
+      "name_uz": "Yoqani tortish",
+      "name_en": "collar_pull",
+      "meaning": "Yolg'on paytida terlash/bosim; g'azabdan keyin 'havo kerak'",
+      "valence": "stress_deception",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S034",
+      "chapter": 5,
+      "name_uz": "Og'izdagi barmoqlar",
+      "name_en": "fingers_in_mouth",
+      "meaning": "Xavfsizlik ehtiyoji; stress ostida bolalikga qaytish",
+      "valence": "anxiety",
+      "eduvision_map": ["stressed", "anxious"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical",
+      "eduvision_use": "Psixolog alert kandidati (majmu + davomiylik bilan)"
+    },
+    {
+      "id": "S035",
+      "chapter": 5,
+      "name_uz": "Kaft bilan yuz/iyak tirash — zerikish",
+      "name_en": "hand_propping_boredom",
+      "meaning": "Qo'l boshni ushlab turadi = zerikish",
+      "valence": "bored",
+      "eduvision_map": ["fatigued", "bored"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical",
+      "eduvision_use": "Dars engagement metric"
+    },
+    {
+      "id": "S036",
+      "chapter": 5,
+      "name_uz": "Baholash (barmoq yuzga, tana tik)",
+      "name_en": "evaluation_gesture",
+      "meaning": "Qiziqib baholamoqda; zerikishdan farq: bosh qo'lda emas",
+      "valence": "evaluative_engaged",
+      "eduvision_map": ["focused"],
+      "cv_detectable": "partial",
+      "priority_for_project": "critical",
+      "warning": "Zerikish bilan aralashtirmaslik — EduVision false positive xavfi"
+    },
+    {
+      "id": "S037",
+      "chapter": 5,
+      "name_uz": "Iyakni silash",
+      "name_en": "chin_stroke",
+      "meaning": "Qaror qabul qilish jarayoni",
+      "valence": "decision",
+      "eduvision_map": ["focused", "thinking"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S038",
+      "chapter": 5,
+      "name_uz": "Qaror majmui",
+      "name_en": "decision_cluster",
+      "meaning": "Baholash → iyak silash → ijobiy (ochiq) yoki salbiy (qo'l chalish) yakun",
+      "valence": "transitional",
+      "eduvision_map": ["focused"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S039",
+      "chapter": 5,
+      "name_uz": "Ensani qashlash",
+      "name_en": "back_of_head_scratch",
+      "meaning": "Kontekstga bog'liq: kepak/terlash/yolg'on/esdan chiqarish",
+      "valence": "ambiguous",
+      "eduvision_map": ["uncertain"],
+      "cv_detectable": "yes",
+      "warning": "Majmu sizda ishlatma"
+    },
+    {
+      "id": "S040",
+      "chapter": 5,
+      "name_uz": "Peshonaga shapaloq",
+      "name_en": "forehead_slap",
+      "meaning": "Esdan chiqargan; qo'rquvsiz tan olish",
+      "valence": "self_reproach_open",
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S041",
+      "chapter": 5,
+      "name_uz": "Bo'yinga shapaloq",
+      "name_en": "neck_slap",
+      "meaning": "Tanbeh olish noxush; negativ/tanqidiy moyillik",
+      "valence": "defensive",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S042",
+      "chapter": 6,
+      "name_uz": "Ko'krakda me'yoriy qo'l chalish",
+      "name_en": "standard_arm_cross",
+      "meaning": "Himoya / negativ / ishonchsiz",
+      "valence": "defensive",
+      "eduvision_map": ["disengaged", "resistant", "stressed"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical",
+      "evidence": "Tinglovchilar qo'l chalish bilan 38% kam o'zlashtirgan (Pease eksperimenti)"
+    },
+    {
+      "id": "S043",
+      "chapter": 6,
+      "name_uz": "Musht qilib qo'l chalish",
+      "name_en": "fist_arm_cross",
+      "meaning": "Dushmanlik kuchaygan",
+      "valence": "hostile",
+      "eduvision_map": ["angry", "stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S044",
+      "chapter": 6,
+      "name_uz": "Yelkada panja bilan chalish",
+      "name_en": "arm_cross_hand_on_upper_arms",
+      "meaning": "O'zini mahkam ushlash; kuchliroq himoya",
+      "valence": "high_defense",
+      "eduvision_map": ["stressed", "anxious"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S045",
+      "chapter": 6,
+      "name_uz": "To'liq bo'lmagan to'siq (bir qo'l)",
+      "name_en": "partial_arm_barrier",
+      "meaning": "Yumshoq himoya",
+      "valence": "mild_defense",
+      "eduvision_map": ["uncertain"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S046",
+      "chapter": 6,
+      "name_uz": "Niqoblangan to'siq (sumka/qadah ikki qo'l)",
+      "name_en": "disguised_barrier",
+      "meaning": "Stressda yashirin himoya",
+      "valence": "anxiety",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S047",
+      "chapter": 7,
+      "name_uz": "Oyoq chalish (standart)",
+      "name_en": "leg_cross_standard",
+      "meaning": "Himoya / negativ; ayollarda odob odatiga ham o'xshashi mumkin",
+      "valence": "defensive",
+      "eduvision_map": ["disengaged"],
+      "cv_detectable": "partial",
+      "warning": "Kontekst + jins + madaniyat"
+    },
+    {
+      "id": "S048",
+      "chapter": 7,
+      "name_uz": "Oyoq '4' raqami (ankle on knee)",
+      "name_en": "figure_four_leg_cross",
+      "meaning": "Raqobat / qarama-qarshi ruh; AQSh erkaklariga xos",
+      "valence": "competitive",
+      "eduvision_map": ["resistant"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S049",
+      "chapter": 7,
+      "name_uz": "4-oyoqni qo'l bilan ushlash",
+      "name_en": "figure_four_lock",
+      "meaning": "Qat'iy, o'zgarmas pozitsiya",
+      "valence": "stubborn",
+      "eduvision_map": ["resistant"],
+      "cv_detectable": "hard"
+    },
+    {
+      "id": "S050",
+      "chapter": 7,
+      "name_uz": "Tik turib oyoq chalish",
+      "name_en": "standing_leg_cross",
+      "meaning": "Himoya / noqulaylik",
+      "valence": "defensive",
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S051",
+      "chapter": 7,
+      "name_uz": "Bir oyoq tovoni boldirga (ayol)",
+      "name_en": "ankle_lock_female",
+      "meaning": "Ichkariga tortilish; uyatchan/himoya",
+      "valence": "withdrawn",
+      "eduvision_map": ["anxious", "withdrawn"],
+      "cv_detectable": "hard",
+      "priority_for_project": "medium"
+    },
+    {
+      "id": "S052",
+      "chapter": 7,
+      "name_uz": "Qo'l+oyoq chalish birga",
+      "name_en": "full_body_closed",
+      "meaning": "Kuchli yopiq/negativ; suhbat 'to'xtagan'",
+      "valence": "strongly_negative",
+      "eduvision_map": ["disengaged", "resistant"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical"
+    },
+    {
+      "id": "S053",
+      "chapter": 8,
+      "name_uz": "Stulga teskari minib o'tirish",
+      "name_en": "chair_straddle",
+      "meaning": "Dominant himoya; nazorat istagi",
+      "valence": "dominant_defensive",
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S054",
+      "chapter": 8,
+      "name_uz": "Mavjud bo'lmagan yungni terish",
+      "name_en": "lint_picking",
+      "meaning": "Ichki norozilik; so'zda rozi bo'lsa ham",
+      "valence": "covert_disagreement",
+      "eduvision_map": ["disengaged", "skeptical"],
+      "cv_detectable": "hard",
+      "priority_for_project": "medium"
+    },
+    {
+      "id": "S055",
+      "chapter": 8,
+      "name_uz": "Bosh odatdagidek",
+      "name_en": "head_neutral",
+      "meaning": "Xolis tinglash",
+      "valence": "neutral",
+      "eduvision_map": ["neutral", "focused"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S056",
+      "chapter": 8,
+      "name_uz": "Bosh yonboshga egilgan",
+      "name_en": "head_tilt",
+      "meaning": "Qiziqish (Darwin kuzatuvi)",
+      "valence": "interested",
+      "eduvision_map": ["focused", "interested"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical"
+    },
+    {
+      "id": "S057",
+      "chapter": 8,
+      "name_uz": "Bosh pastga",
+      "name_en": "head_down",
+      "meaning": "Tanqidiy / salbiy / norozi",
+      "valence": "negative",
+      "eduvision_map": ["disengaged", "depressed"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical"
+    },
+    {
+      "id": "S058",
+      "chapter": 8,
+      "name_uz": "Qo'llar bosh orqasida (catapult)",
+      "name_en": "hands_behind_head",
+      "meaning": "O'ziga ishonch / ustunlik / bilaman",
+      "valence": "dominant_confident",
+      "eduvision_map": ["teacher_confident", "student_overconfident"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S059",
+      "chapter": 8,
+      "name_uz": "Tayyorlik holati (o'tirgan)",
+      "name_en": "seated_readiness",
+      "meaning": "Qo'llar tizzada, tana oldinga — harakatga shay",
+      "valence": "ready",
+      "eduvision_map": ["engaged", "ready_to_leave_or_act"],
+      "cv_detectable": "yes",
+      "eduvision_use": "Dars oxiri / chiqishga tayyorlik vs savolga tayyorlikni kontekst bilan ajrat"
+    },
+    {
+      "id": "S060",
+      "chapter": 8,
+      "name_uz": "Agressiv tayyorlik",
+      "name_en": "aggressive_readiness",
+      "meaning": "Qo'llar yonboshda, iyagi oldinga",
+      "valence": "aggressive",
+      "eduvision_map": ["angry"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S061",
+      "chapter": 9,
+      "name_uz": "Ko'z qorachig'i kengayishi",
+      "name_en": "pupil_dilation",
+      "meaning": "Ijobiy qiziqish / hayajon (4x gacha)",
+      "valence": "positive_arousal",
+      "eduvision_map": ["focused", "interested"],
+      "cv_detectable": "hard_4k_close",
+      "warning": "100 kishilik zalda amaliy emas; yaqin kamera kerak"
+    },
+    {
+      "id": "S062",
+      "chapter": 9,
+      "name_uz": "Ko'z qorachig'i torayishi",
+      "name_en": "pupil_constriction",
+      "meaning": "Salbiy / g'azab ('ilon ko'z')",
+      "valence": "negative",
+      "eduvision_map": ["angry", "stressed"],
+      "cv_detectable": "hard_4k_close"
+    },
+    {
+      "id": "S063",
+      "chapter": 9,
+      "name_uz": "Nigoh uchrashuvi <1/3",
+      "name_en": "gaze_avoidance",
+      "meaning": "Yashirish / yolg'on / noqulaylik",
+      "valence": "avoidant",
+      "eduvision_map": ["disengaged", "anxious"],
+      "cv_detectable": "yes_proxy",
+      "eduvision_use": "Doska/o'qituvchiga qarash foizi = attention_score"
+    },
+    {
+      "id": "S064",
+      "chapter": 9,
+      "name_uz": "Nigoh uchrashuvi >2/3",
+      "name_en": "high_gaze",
+      "meaning": "Qiziqish (qorachiq keng) YOKI dushmanlik (qorachiq tor)",
+      "valence": "ambiguous_high_attention",
+      "eduvision_map": ["focused", "or_hostile"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S065",
+      "chapter": 9,
+      "name_uz": "Ishbilarmon nigoh",
+      "name_en": "business_gaze",
+      "meaning": "Uchburchak: ko'zlar + peshona",
+      "valence": "serious",
+      "eduvision_map": ["focused"],
+      "cv_detectable": "hard"
+    },
+    {
+      "id": "S066",
+      "chapter": 9,
+      "name_uz": "Ijtimoiy nigoh",
+      "name_en": "social_gaze",
+      "meaning": "Ko'zlar + og'iz zonasi",
+      "valence": "social",
+      "cv_detectable": "hard"
+    },
+    {
+      "id": "S067",
+      "chapter": 9,
+      "name_uz": "Ko'z qiri bilan qarash",
+      "name_en": "sideways_glance",
+      "meaning": "Qiziqish yoki dushmanlik (qosh/og'iz bilan)",
+      "valence": "ambiguous",
+      "eduvision_map": ["interested", "or_hostile"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S068",
+      "chapter": 9,
+      "name_uz": "Yopilgan qovoqlar / uzun yumish",
+      "name_en": "eye_closure",
+      "meaning": "Bloklash / zerikish / rad etish",
+      "valence": "negative",
+      "eduvision_map": ["fatigued", "disengaged"],
+      "cv_detectable": "yes",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S069",
+      "chapter": 10,
+      "name_uz": "Zimdan nigoh + qovoq tushirish",
+      "name_en": "coy_glance",
+      "meaning": "Jalb / flört (sinfdan tashqari kontekst)",
+      "valence": "affiliative",
+      "eduvision_map": null,
+      "eduvision_use": "Auditoriya monitoringida odatda IGNORE (etika)"
+    },
+    {
+      "id": "S070",
+      "chapter": 10,
+      "name_uz": "Jalb qilishda tana o'zgarishi",
+      "name_en": "courtship_tonus",
+      "meaning": "Mushak tonusi ↑, qaddi tik, qorin tortiladi",
+      "valence": "arousal",
+      "eduvision_map": null,
+      "eduvision_use": "Etikadan tashqari — psixolog moduliga kiritma"
+    },
+    {
+      "id": "S071",
+      "chapter": 11,
+      "name_uz": "Stress rituallari (tirnoq, tugma, uzuk, ensani qashlash)",
+      "name_en": "displacement_activities",
+      "meaning": "Ichki zo'riqish / tinchlanish ehtiyoji",
+      "valence": "anxiety",
+      "eduvision_map": ["stressed", "anxious"],
+      "cv_detectable": "partial",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S072",
+      "chapter": 11,
+      "name_uz": "Sigaret tutuni yuqoriga",
+      "name_en": "smoke_up",
+      "meaning": "Ijobiy / o'ziga ishonch",
+      "valence": "positive",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S073",
+      "chapter": 11,
+      "name_uz": "Sigaret tutuni pastga",
+      "name_en": "smoke_down",
+      "meaning": "Salbiy / shubha / yashirinlik",
+      "valence": "negative",
+      "cv_detectable": "no_classroom"
+    },
+    {
+      "id": "S074",
+      "chapter": 11,
+      "name_uz": "Ko'zoynak bandini og'izga",
+      "name_en": "glasses_arm_in_mouth",
+      "meaning": "Vaqt cho'zish / o'ylash (trubka o'rniga)",
+      "valence": "thinking_delay",
+      "eduvision_map": ["thinking"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S075",
+      "chapter": 11,
+      "name_uz": "Ko'zoynak ustidan qarash",
+      "name_en": "looking_over_glasses",
+      "meaning": "Tanqid / baholash; salbiy reaksiya chaqirishi mumkin",
+      "valence": "critical",
+      "eduvision_map": ["teacher_critical"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S076",
+      "chapter": 12,
+      "name_uz": "Mulkka suyanish / oyoq stolga",
+      "name_en": "territorial_claim",
+      "meaning": "Hududiy da'vo / ustunlik / beparvolik",
+      "valence": "dominant",
+      "eduvision_map": ["teacher_territorial"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S077",
+      "chapter": 13,
+      "name_uz": "Aks ettirish (mirroring)",
+      "name_en": "mirroring",
+      "meaning": "Yakdillik / yoqtirish / guruh ichida moslashuv",
+      "valence": "rapport",
+      "eduvision_map": ["group_cohesion"],
+      "cv_detectable": "yes_via_pose_similarity",
+      "eduvision_use": "Guruh ichida bir xil yopiq poza = umumiy norozilik to'lqini"
+    },
+    {
+      "id": "S078",
+      "chapter": 14,
+      "name_uz": "Balandroq turish / baland joy",
+      "name_en": "elevation_status",
+      "meaning": "Maqom / ta'sir (minbar, sudya, o'qituvchi stoli)",
+      "valence": "status",
+      "eduvision_map": ["teacher_status_geometry"],
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S079",
+      "chapter": 14,
+      "name_uz": "Bo'yni kichraytirish / bukilish",
+      "name_en": "status_lowering",
+      "meaning": "Itoat / tinchlantirish",
+      "valence": "submissive",
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S080",
+      "chapter": 15,
+      "name_uz": "Gavda eshik tomon",
+      "name_en": "torso_toward_exit",
+      "meaning": "Ketishni xohlaydi; suhbatni to'xtatish",
+      "valence": "exit_intent",
+      "eduvision_map": ["disengaged", "ready_to_leave"],
+      "cv_detectable": "yes",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S081",
+      "chapter": 15,
+      "name_uz": "Oyoq uchi yo'nalishi",
+      "name_en": "foot_pointing",
+      "meaning": "Qiziqish yo'nalishi yoki ketish yo'nalishi",
+      "valence": "directional_interest",
+      "eduvision_map": ["attention_direction"],
+      "cv_detectable": "partial",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S082",
+      "chapter": 15,
+      "name_uz": "Ochiq 90° burchak",
+      "name_en": "open_angle_stance",
+      "meaning": "Erkin suhbat; uchinchi odamni taklif",
+      "valence": "open_social",
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S083",
+      "chapter": 15,
+      "name_uz": "Yopiq 0° holat",
+      "name_en": "closed_face_to_face",
+      "meaning": "Intim / eksklyuziv; boshqalarni chiqarish",
+      "valence": "exclusive",
+      "cv_detectable": "yes"
+    },
+    {
+      "id": "S084",
+      "chapter": 15,
+      "name_uz": "Gavdani suhbatdoshga burish",
+      "name_en": "torso_orientation_engagement",
+      "meaning": "Haqiqiy qiziqish; faqat bosh burilishi yetarli emas",
+      "valence": "engaged",
+      "eduvision_map": ["focused"],
+      "cv_detectable": "yes",
+      "priority_for_project": "critical",
+      "eduvision_use": "attention_score: face_to_teacher AND torso_to_teacher"
+    },
+    {
+      "id": "S085",
+      "chapter": 16,
+      "name_uz": "Stol B1 burchak",
+      "name_en": "table_corner_position",
+      "meaning": "Do'stona erkin suhbat",
+      "valence": "cooperative",
+      "cv_detectable": "n_a_layout"
+    },
+    {
+      "id": "S086",
+      "chapter": 16,
+      "name_uz": "Stol B2 yonma-yon",
+      "name_en": "table_side_by_side",
+      "meaning": "Ishchan hamkorlik",
+      "valence": "collaborative",
+      "cv_detectable": "n_a_layout"
+    },
+    {
+      "id": "S087",
+      "chapter": 16,
+      "name_uz": "Stol B3 ro'para",
+      "name_en": "table_opposite",
+      "meaning": "Raqobat / himoya; stol to'siq",
+      "valence": "competitive",
+      "cv_detectable": "n_a_layout"
+    },
+    {
+      "id": "S088",
+      "chapter": 16,
+      "name_uz": "Stol B4 mustaqil",
+      "name_en": "table_distant_diagonal",
+      "meaning": "Aloqa istamaslik",
+      "valence": "avoidant",
+      "cv_detectable": "n_a_layout"
+    },
+    {
+      "id": "S089",
+      "chapter": 16,
+      "name_uz": "Dumaloq vs kvadrat vs to'g'ri burchakli stol",
+      "name_en": "table_shape_status",
+      "meaning": "Dumaloq: tenglik; kvadrat: teng raqobat; uzun: ierarxiya (bosh o'rin)",
+      "valence": "status_geometry",
+      "eduvision_use": "Auditoriya layout: qatorlar ierarxik; doira seminar engagement ↑"
+    },
+    {
+      "id": "S090",
+      "chapter": 17,
+      "name_uz": "Kreslo o'lchami / balandligi / joyi",
+      "name_en": "chair_status_manipulation",
+      "meaning": "Sun'iy maqom oshirish",
+      "valence": "status",
+      "cv_detectable": "yes_geometry"
+    },
+    {
+      "id": "S091",
+      "chapter": 18,
+      "name_uz": "Ochiqlik holati majmui",
+      "name_en": "openness_cluster",
+      "meaning": "Ochiq kaft, keng oyoq, osoyishta bosh — itoatkor ochiqlik",
+      "valence": "open",
+      "eduvision_map": ["engaged", "receptive"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S092",
+      "chapter": 18,
+      "name_uz": "Yolg'on holati majmui",
+      "name_en": "deception_cluster",
+      "meaning": "Qovoq ishqalash + pastga nigoh + qosh ko'tarilgan + bosh yon/egilgan",
+      "valence": "deceptive_negative",
+      "eduvision_map": ["stressed", "uncertain"],
+      "cv_detectable": "partial",
+      "priority_for_project": "high"
+    },
+    {
+      "id": "S093",
+      "chapter": 18,
+      "name_uz": "Soxta ishonch (kulgi + yoqa/to'siq)",
+      "name_en": "fake_confidence",
+      "meaning": "Kongruent emas: yurish ishonchli, qo'l himoya qiladi",
+      "valence": "incongruent",
+      "eduvision_map": ["stressed"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S094",
+      "chapter": 18,
+      "name_uz": "Norozilik ayol majmui",
+      "name_en": "female_disapproval_cluster",
+      "meaning": "Zimdan nigoh, bosh oldinga, qosh, qo'l chalish, og'iz pastga",
+      "valence": "disapproval",
+      "eduvision_map": ["disengaged", "resistant"],
+      "cv_detectable": "partial"
+    },
+    {
+      "id": "S095",
+      "chapter": 18,
+      "name_uz": "Yopiq shubhali tashqi ko'rinish",
+      "name_en": "closed_suspicious_appearance",
+      "meaning": "Papka to'siq, qo'l-oyoq chalish, qora ko'zoynak, yuz yopiq — birinchi qadamni o'zi tashlamaydi",
+      "valence": "closed",
+      "eduvision_map": ["withdrawn"],
+      "cv_detectable": "partial"
+    }
+  ],
+  "eduvision_emotion_bridge": {
+    "current_tz_emotions": ["focused", "neutral", "fatigued", "stressed", "depressed", "angry"],
+    "book_enriched_labels": {
+      "focused": ["S056_head_tilt", "S036_evaluation", "S063_inverse_gaze_to_teacher", "S084_torso_to_teacher", "S037_chin_stroke"],
+      "neutral": ["S055_head_neutral", "S011_crowded_blank_face_false_positive"],
+      "fatigued": ["S035_hand_propping", "S068_eye_closure", "S008_chin_down_arms_crossed", "S030_eye_rub"],
+      "stressed": ["S028_mouth_cover", "S029_nose_touch", "S032_neck_scratch", "S033_collar_pull", "S034_fingers_in_mouth", "S071_displacement", "S022_interlocked_fingers", "S044_arm_cross_grip"],
+      "depressed": ["S057_head_down_persistent", "S051_ankle_lock_withdrawn", "S035_propping_long"],
+      "angry": ["S043_fist_cross", "S060_aggressive_readiness", "S014_pointing", "S062_pupil_constriction"],
+      "disengaged_extra": ["S042_arm_cross", "S052_full_closed", "S080_torso_exit", "S054_lint_pick", "S047_leg_cross"],
+      "interested_extra": ["S056_head_tilt", "S084_torso_orientation", "S061_pupil_dilation"]
+    },
+    "attention_score_formula_proposal": {
+      "inputs": [
+        "face_toward_teacher_or_board",
+        "torso_toward_teacher_or_board",
+        "head_not_down",
+        "eyes_open",
+        "not_hand_propping_head",
+        "not_arms_crossed_with_chin_down"
+      ],
+      "weights_hint": "Pease: faqat bosh burilishi yetarli emas — gavda yo'nalishi haqiqiy qiziqish"
+    },
+    "stress_score_formula_proposal": {
+      "inputs": [
+        "hand_to_face_rate",
+        "mouth_nose_eye_ear_neck_touches",
+        "self_hug_arm_cross",
+        "interlocked_fingers",
+        "displacement_fidget",
+        "fingers_in_mouth"
+      ],
+      "rule": "Yolg'iz belgi ≠ stress. Majmu + vaqt oynasi. Bu tibbiy tashxis emas."
+    },
+    "false_positive_guards": [
+      "Sovuq xona → qo'l/oyoq chalish",
+      "Noqulay stul → oyoq chalish",
+      "Zich joy / imtihon → ifodasiz yuz ≠ depressiya",
+      "Baholash barmog'i ≠ zerikish (bosh qo'lda emas)",
+      "Ko'zoynak tuzatish ≠ burniga tegish (aldov)",
+      "Flört signallari auditoriya AI da ishlatilmasin"
+    ]
+  },
+  "camera_priority_matrix": {
+    "must_detect_for_mvp": [
+      "S008", "S035", "S036", "S042", "S052", "S056", "S057", "S063", "S068", "S084", "S028", "S034"
+    ],
+    "phase2_micro_gestures": [
+      "S029", "S030", "S031", "S032", "S022", "S037", "S071", "S080", "S081"
+    ],
+    "teacher_kpi": [
+      "S012", "S013", "S014", "S025", "S075", "S078"
+    ],
+    "out_of_scope_classroom": [
+      "S015", "S016", "S017", "S018", "S019", "S069", "S070", "S072", "S073"
+    ]
+  }
+}

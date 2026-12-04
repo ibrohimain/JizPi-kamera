@@ -1,0 +1,125 @@
+{
+  "session_id": "20261129-152058-a92b70",
+  "start_time": "2026-11-29T15:20:58+05:00",
+  "end_time": "2026-11-29T15:20:58+05:00",
+  "duration_sec": 0.0,
+  "events": [
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "session_start",
+      "payload": {
+        "message": "Sessiya boshlandi"
+      }
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.8,
+      "body_cues": [
+        "head_neutral",
+        "eyes_open"
+      ]
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "present",
+      "payload": {
+        "at": "2026-11-29T15:20:58+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "utterance",
+      "payload": {
+        "text_preview": "AI kamera MVP",
+        "topic": "texnologiya_ai"
+      }
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "left_frame",
+      "payload": {
+        "at": "2026-11-29T15:20:58+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "is_present": true,
+      "mood": "fatigued",
+      "confidence": 0.7,
+      "body_cues": [
+        "head_down"
+      ]
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "returned_frame",
+      "payload": {
+        "left_at": "2026-11-29T15:20:58+05:00",
+        "returned_at": "2026-11-29T15:20:58+05:00",
+        "duration_sec": 0.6
+      }
+    },
+    {
+      "session_id": "20261129-152058-a92b70",
+      "timestamp": "2026-11-29T15:20:58+05:00",
+      "event": "session_stop",
+      "payload": {
+        "duration_sec": 0.0
+      }
+    }
+  ],
+  "utterances": [
+    {
+      "session_id": "20261129-152058-a92b70",
+      "started_at": "2026-11-29T15:20:58+05:00",
+      "ended_at": "2026-11-29T15:20:58+05:00",
+      "text": "AI kamera MVP",
+      "topic": {
+        "label": "texnologiya_ai",
+        "confidence": 0.5,
+        "keywords": [
+          "intellekt",
+          "kamera",
+          "vision"
+        ],
+        "summary": "Mavzu: texnologiya ai. Kalit so'zlar: intellekt, kamera, vision. Asosiy gap: «Bugun darsda suniy intellekt va kamera vision loyiha MVP sini muhokama qildik»",
+        "scores": {
+          "ta'lim_dars": 1.0,
+          "texnologiya_ai": 3.0,
+          "loyiha_biznes": 2.0,
+          "psixologiya_kayfiyat": 0.0,
+          "tashkiliy": 0.0
+        }
+      }
+    }
+  ],
+  "presence_gaps": [
+    {
+      "left_at": "2026-11-29T15:20:58+05:00",
+      "returned_at": "2026-11-29T15:20:58+05:00",
+      "duration_sec": 0.6
+    }
+  ],
+  "meta": {
+    "test": true
+  }
+}

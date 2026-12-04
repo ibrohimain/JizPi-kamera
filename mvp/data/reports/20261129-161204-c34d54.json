@@ -1,0 +1,623 @@
+{
+  "session_id": "20261129-161204-c34d54",
+  "start_time": "2026-11-29T16:12:04+05:00",
+  "end_time": "2026-11-29T16:12:53+05:00",
+  "duration_sec": 48.9,
+  "duration_min": 0.81,
+  "presence": {
+    "present_sec": 31.2,
+    "absent_sec": 17.7,
+    "present_percent": 63.8,
+    "left_count": 17,
+    "gaps": [
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:12:07+05:00",
+        "returned_at": "2026-11-29T16:12:08+05:00",
+        "duration_sec": 1.5
+      },
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:12:13+05:00",
+        "returned_at": "2026-11-29T16:12:18+05:00",
+        "duration_sec": 5.5
+      },
+      {
+        "person_id": "Noma'lum-41",
+        "left_at": "2026-11-29T16:12:22+05:00",
+        "returned_at": "2026-11-29T16:12:24+05:00",
+        "duration_sec": 2.9
+      },
+      {
+        "person_id": "Noma'lum-41",
+        "left_at": "2026-11-29T16:12:25+05:00",
+        "returned_at": "2026-11-29T16:12:28+05:00",
+        "duration_sec": 3.9
+      },
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:12:19+05:00",
+        "returned_at": "2026-11-29T16:12:31+05:00",
+        "duration_sec": 12.1
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:44+05:00",
+        "returned_at": "2026-11-29T16:12:45+05:00",
+        "duration_sec": 1.4
+      },
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:12:43+05:00",
+        "returned_at": "2026-11-29T16:12:46+05:00",
+        "duration_sec": 3.2
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:45+05:00",
+        "returned_at": "2026-11-29T16:12:46+05:00",
+        "duration_sec": 2.0
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:47+05:00",
+        "returned_at": "2026-11-29T16:12:47+05:00",
+        "duration_sec": 0.8
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:47+05:00",
+        "returned_at": "2026-11-29T16:12:48+05:00",
+        "duration_sec": 1.4
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:48+05:00",
+        "returned_at": "2026-11-29T16:12:49+05:00",
+        "duration_sec": 1.2
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:49+05:00",
+        "returned_at": "2026-11-29T16:12:49+05:00",
+        "duration_sec": 0.6
+      },
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:12:46+05:00",
+        "returned_at": "2026-11-29T16:12:49+05:00",
+        "duration_sec": 4.0
+      },
+      {
+        "person_id": "Noma'lum-40",
+        "left_at": "2026-11-29T16:12:05+05:00",
+        "returned_at": null,
+        "duration_sec": 48.3
+      },
+      {
+        "person_id": "Noma'lum-41",
+        "left_at": "2026-11-29T16:12:29+05:00",
+        "returned_at": null,
+        "duration_sec": 24.3
+      },
+      {
+        "person_id": "Noma'lum-42",
+        "left_at": "2026-11-29T16:12:31+05:00",
+        "returned_at": null,
+        "duration_sec": 22.3
+      },
+      {
+        "person_id": "Noma'lum-43",
+        "left_at": "2026-11-29T16:12:49+05:00",
+        "returned_at": null,
+        "duration_sec": 4.3
+      }
+    ]
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 118,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "stressed": {
+          "count": 118,
+          "percent": 100.0,
+          "label_uz": "stress/norozi"
+        }
+      },
+      "dominant_mood": "stressed",
+      "dominant_mood_uz": "stress/norozi",
+      "inner_state": "stress / noqulaylik",
+      "body_language_top": [
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 118
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 112
+        },
+        {
+          "cue": "head_up",
+          "label_uz": "bosh yuqoriga",
+          "count": 99
+        },
+        {
+          "cue": "mouth_active",
+          "label_uz": "og'iz faol (gapirish/ifoda)",
+          "count": 98
+        },
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 69
+        },
+        {
+          "cue": "close_to_camera",
+          "label_uz": "kameraga yaqin",
+          "count": 49
+        },
+        {
+          "cue": "gaze_averted",
+          "label_uz": "nigoh chetga",
+          "count": 18
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 17
+        }
+      ],
+      "left_count": 5,
+      "gaps": [
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:12:07+05:00",
+          "returned_at": "2026-11-29T16:12:08+05:00",
+          "duration_sec": 1.5
+        },
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:12:13+05:00",
+          "returned_at": "2026-11-29T16:12:18+05:00",
+          "duration_sec": 5.5
+        },
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:12:19+05:00",
+          "returned_at": "2026-11-29T16:12:31+05:00",
+          "duration_sec": 12.1
+        },
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:12:43+05:00",
+          "returned_at": "2026-11-29T16:12:46+05:00",
+          "duration_sec": 3.2
+        },
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:12:46+05:00",
+          "returned_at": "2026-11-29T16:12:49+05:00",
+          "duration_sec": 4.0
+        }
+      ],
+      "summary": "Ibrohim: asosiy kayfiyat — stress/norozi. Ichki holat: stress / noqulaylik. Kuzatilgan kadrlar: 118. Kadrdan chiqish: 5 marta.",
+      "advice": "Stress proxy — tempo va nafas; yakka belgi emas, klaster.",
+      "approx_present_sec": 24.6,
+      "present_percent_of_session": 50.2
+    },
+    {
+      "person_id": "Noma'lum-41",
+      "display_name": "Noma'lum-41",
+      "frames_seen": 18,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "withdrawn": {
+          "count": 12,
+          "percent": 66.7,
+          "label_uz": "yopiq/ichki zo'riqish"
+        },
+        "stressed": {
+          "count": 5,
+          "percent": 27.8,
+          "label_uz": "stress/norozi"
+        },
+        "sad": {
+          "count": 1,
+          "percent": 5.6,
+          "label_uz": "xafa/past kayfiyat"
+        }
+      },
+      "dominant_mood": "withdrawn",
+      "dominant_mood_uz": "yopiq/ichki zo'riqish",
+      "inner_state": "stress / noqulaylik",
+      "body_language_top": [
+        {
+          "cue": "head_up",
+          "label_uz": "bosh yuqoriga",
+          "count": 14
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 14
+        },
+        {
+          "cue": "far_from_camera",
+          "label_uz": "kameradan uzoq",
+          "count": 12
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 9
+        },
+        {
+          "cue": "lips_compressed",
+          "label_uz": "lablar siqilgan (o'zini tutish)",
+          "count": 9
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 9
+        },
+        {
+          "cue": "gaze_averted",
+          "label_uz": "nigoh chetga",
+          "count": 6
+        },
+        {
+          "cue": "brows_drawn",
+          "label_uz": "qoshlar tortilgan (g'azab proxy)",
+          "count": 5
+        }
+      ],
+      "left_count": 3,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-41",
+          "left_at": "2026-11-29T16:12:22+05:00",
+          "returned_at": "2026-11-29T16:12:24+05:00",
+          "duration_sec": 2.9
+        },
+        {
+          "person_id": "Noma'lum-41",
+          "left_at": "2026-11-29T16:12:25+05:00",
+          "returned_at": "2026-11-29T16:12:28+05:00",
+          "duration_sec": 3.9
+        },
+        {
+          "person_id": "Noma'lum-41",
+          "left_at": "2026-11-29T16:12:29+05:00",
+          "returned_at": null,
+          "duration_sec": 24.3
+        }
+      ],
+      "summary": "Noma'lum-41: asosiy kayfiyat — yopiq/ichki zo'riqish. Ichki holat: stress / noqulaylik. Kuzatilgan kadrlar: 18. Kadrdan chiqish: 3 marta.",
+      "advice": "Yopiq/ichki zo'riqish — ochiq savol va xavfsiz muhit.",
+      "approx_present_sec": 3.7,
+      "present_percent_of_session": 7.7
+    },
+    {
+      "person_id": "Noma'lum-43",
+      "display_name": "Noma'lum-43",
+      "frames_seen": 12,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "stressed": {
+          "count": 12,
+          "percent": 100.0,
+          "label_uz": "stress/norozi"
+        }
+      },
+      "dominant_mood": "stressed",
+      "dominant_mood_uz": "stress/norozi",
+      "inner_state": "stress / noqulaylik",
+      "body_language_top": [
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 12
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 12
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 12
+        },
+        {
+          "cue": "head_up",
+          "label_uz": "bosh yuqoriga",
+          "count": 11
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 5
+        },
+        {
+          "cue": "gaze_averted",
+          "label_uz": "nigoh chetga",
+          "count": 4
+        },
+        {
+          "cue": "mouth_active",
+          "label_uz": "og'iz faol (gapirish/ifoda)",
+          "count": 3
+        },
+        {
+          "cue": "head_tilt_side",
+          "label_uz": "bosh yonbosh (baholash/noaniqlik)",
+          "count": 1
+        }
+      ],
+      "left_count": 7,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:44+05:00",
+          "returned_at": "2026-11-29T16:12:45+05:00",
+          "duration_sec": 1.4
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:45+05:00",
+          "returned_at": "2026-11-29T16:12:46+05:00",
+          "duration_sec": 2.0
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:47+05:00",
+          "returned_at": "2026-11-29T16:12:47+05:00",
+          "duration_sec": 0.8
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:47+05:00",
+          "returned_at": "2026-11-29T16:12:48+05:00",
+          "duration_sec": 1.4
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:48+05:00",
+          "returned_at": "2026-11-29T16:12:49+05:00",
+          "duration_sec": 1.2
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:49+05:00",
+          "returned_at": "2026-11-29T16:12:49+05:00",
+          "duration_sec": 0.6
+        },
+        {
+          "person_id": "Noma'lum-43",
+          "left_at": "2026-11-29T16:12:49+05:00",
+          "returned_at": null,
+          "duration_sec": 4.3
+        }
+      ],
+      "summary": "Noma'lum-43: asosiy kayfiyat — stress/norozi. Ichki holat: stress / noqulaylik. Kuzatilgan kadrlar: 12. Kadrdan chiqish: 7 marta.",
+      "advice": "Stress proxy — tempo va nafas; yakka belgi emas, klaster.",
+      "approx_present_sec": 2.5,
+      "present_percent_of_session": 5.1
+    },
+    {
+      "person_id": "Noma'lum-40",
+      "display_name": "Noma'lum-40",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "stressed": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "stress/norozi"
+        }
+      },
+      "dominant_mood": "stressed",
+      "dominant_mood_uz": "stress/norozi",
+      "inner_state": "g'azab / norozilik",
+      "body_language_top": [
+        {
+          "cue": "gaze_averted",
+          "label_uz": "nigoh chetga",
+          "count": 1
+        },
+        {
+          "cue": "head_up",
+          "label_uz": "bosh yuqoriga",
+          "count": 1
+        },
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 1
+        },
+        {
+          "cue": "lips_compressed",
+          "label_uz": "lablar siqilgan (o'zini tutish)",
+          "count": 1
+        },
+        {
+          "cue": "mouth_corners_down",
+          "label_uz": "og'iz burchaklari past (xafa proxy)",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-40",
+          "left_at": "2026-11-29T16:12:05+05:00",
+          "returned_at": null,
+          "duration_sec": 48.3
+        }
+      ],
+      "summary": "Noma'lum-40: asosiy kayfiyat — stress/norozi. Ichki holat: g'azab / norozilik. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Stress proxy — tempo va nafas; yakka belgi emas, klaster.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.4
+    },
+    {
+      "person_id": "Noma'lum-42",
+      "display_name": "Noma'lum-42",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "stressed": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "stress/norozi"
+        }
+      },
+      "dominant_mood": "stressed",
+      "dominant_mood_uz": "stress/norozi",
+      "inner_state": "stress / noqulaylik",
+      "body_language_top": [
+        {
+          "cue": "head_neutral",
+          "label_uz": "bosh odatiy holatda",
+          "count": 1
+        },
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 1
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-42",
+          "left_at": "2026-11-29T16:12:31+05:00",
+          "returned_at": null,
+          "duration_sec": 22.3
+        }
+      ],
+      "summary": "Noma'lum-42: asosiy kayfiyat — stress/norozi. Ichki holat: stress / noqulaylik. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Stress proxy — tempo va nafas; yakka belgi emas, klaster.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.4
+    }
+  ],
+  "people_count": 5,
+  "mood_share": {
+    "stressed": {
+      "count": 137,
+      "percent": 91.3,
+      "approx_seconds": 28.5,
+      "label_uz": "stress/norozi"
+    },
+    "withdrawn": {
+      "count": 12,
+      "percent": 8.0,
+      "approx_seconds": 2.5,
+      "label_uz": "yopiq/ichki zo'riqish"
+    },
+    "sad": {
+      "count": 1,
+      "percent": 0.7,
+      "approx_seconds": 0.2,
+      "label_uz": "xafa/past kayfiyat"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 118
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 112
+    },
+    {
+      "cue": "head_up",
+      "label_uz": "bosh yuqoriga",
+      "count": 99
+    },
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 98
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 69
+    },
+    {
+      "cue": "close_to_camera",
+      "label_uz": "kameraga yaqin",
+      "count": 49
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 18
+    },
+    {
+      "cue": "face_asymmetry",
+      "label_uz": "yuz asimmetriyasi",
+      "count": 17
+    }
+  ],
+  "speech": {
+    "utterance_count": 1,
+    "topics": [
+      {
+        "label": "loyiha_biznes",
+        "count": 1
+      }
+    ],
+    "utterances": [
+      {
+        "session_id": "20261129-161204-c34d54",
+        "started_at": "2026-11-29T16:12:05+05:00",
+        "ended_at": "2026-11-29T16:12:50+05:00",
+        "text": "hozir yosh bolali demak bugun loyiha bilan shug'ullanib biz qisqacha tushuntirib beradigan ursam loyihamizni mazmuni kompyuterlar uchun ishlab chiqilayotgani va kameralar bo'yicha ishlash",
+        "topic": {
+          "label": "loyiha_biznes",
+          "confidence": 0.667,
+          "keywords": [
+            "loyiha"
+          ],
+          "summary": "Mavzu: loyiha biznes. Kalit so'zlar: loyiha. Asosiy gap: «hozir yosh bolali demak bugun loyiha bilan shug'ullanib biz qisqacha tushuntirib beradigan ursam loyihamizni mazmuni kompyuterlar uchun ishlab chiqilayotgani va kameralar bo'yicha »",
+          "scores": {
+            "ta'lim_dars": 0.0,
+            "texnologiya_ai": 1.0,
+            "loyiha_biznes": 2.0,
+            "psixologiya_kayfiyat": 0.0,
+            "tashkiliy": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "summary": "Sessiya: kadrda ~64%. Markazda kuzatilgan shaxslar: Ibrohim, Noma'lum-41, Noma'lum-43, Noma'lum-40, Noma'lum-42. Umumiy asosiy kayfiyat: stress/norozi. Gapirishlar: 1. Mavzu: loyiha_biznes.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

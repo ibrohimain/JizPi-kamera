@@ -1,0 +1,78 @@
+{
+  "session_id": "20261129-152313-d4d345",
+  "start_time": "2026-11-29T15:23:13+05:00",
+  "end_time": "2026-11-29T15:24:42+05:00",
+  "duration_sec": 89.5,
+  "duration_min": 1.49,
+  "presence": {
+    "present_sec": 85.5,
+    "absent_sec": 4.0,
+    "present_percent": 95.5,
+    "left_count": 0,
+    "gaps": []
+  },
+  "mood_share": {
+    "positive": {
+      "count": 191,
+      "percent": 45.3,
+      "approx_seconds": 38.7,
+      "label_uz": "ijobiy/mamnun"
+    },
+    "focused": {
+      "count": 131,
+      "percent": 31.0,
+      "approx_seconds": 26.5,
+      "label_uz": "diqqatli/faol"
+    },
+    "stressed": {
+      "count": 100,
+      "percent": 23.7,
+      "approx_seconds": 20.2,
+      "label_uz": "stress/norozi"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "diqqatli/faol",
+    "o'rtasida": "ijobiy/mamnun",
+    "oxirida": "ijobiy/mamnun"
+  },
+  "body_language_top": [
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 422
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 421
+    },
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 407
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 320
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 101
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 17
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 95%. Asosiy kayfiyat: ijobiy/mamnun. Kadrdan chiqishlar: 0 marta. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Keyingi sessiyada mikrofon ruxsatini tekshirib, mavzuni ovozda tahlil qiling."
+}

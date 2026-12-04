@@ -1,0 +1,7113 @@
+{
+  "session_id": "20261129-164518-059249",
+  "start_time": "2026-11-29T16:45:18+05:00",
+  "end_time": "2026-11-29T16:45:56+05:00",
+  "duration_sec": 37.7,
+  "events": [
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:18+05:00",
+      "event": "session_start",
+      "payload": {
+        "message": "Sessiya boshlandi"
+      }
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:20+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_up",
+        "seated_distance_ok",
+        "mouth_open",
+        "eyes_open"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqatli / ishchi — nigoh barqaror",
+          "body_cues": [
+            "head_up",
+            "seated_distance_ok",
+            "mouth_open",
+            "eyes_open"
+          ],
+          "face_box": [
+            473,
+            95,
+            258,
+            334
+          ],
+          "match_score": 0.437,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:20+05:00",
+      "event": "present",
+      "payload": {
+        "person_id": "Ibrohim",
+        "at": "2026-11-29T16:45:20+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:20+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.5,
+          "inner_state": "diqqatli / ishchi — nigoh barqaror",
+          "body_cues": [
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            429,
+            148,
+            274,
+            388
+          ],
+          "match_score": 0.671,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:20+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.667,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.6666666666666666,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            447,
+            156,
+            269,
+            381
+          ],
+          "match_score": 0.671,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:20+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            452,
+            167,
+            266,
+            376
+          ],
+          "match_score": 0.656,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:21+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.6,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.6,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            432,
+            181,
+            273,
+            363
+          ],
+          "match_score": 0.657,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:21+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.667,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.6666666666666666,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            416,
+            180,
+            294,
+            387
+          ],
+          "match_score": 0.661,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:21+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.714,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.7142857142857143,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            409,
+            192,
+            290,
+            398
+          ],
+          "match_score": 0.648,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:21+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            406,
+            192,
+            299,
+            380
+          ],
+          "match_score": 0.62,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:21+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            411,
+            189,
+            292,
+            380
+          ],
+          "match_score": 0.621,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:22+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            410,
+            186,
+            291,
+            380
+          ],
+          "match_score": 0.616,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:22+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            406,
+            189,
+            297,
+            394
+          ],
+          "match_score": 0.627,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:22+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            412,
+            188,
+            293,
+            386
+          ],
+          "match_score": 0.632,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:22+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            416,
+            188,
+            287,
+            389
+          ],
+          "match_score": 0.632,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:22+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            413,
+            194,
+            289,
+            382
+          ],
+          "match_score": 0.622,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:23+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            414,
+            192,
+            289,
+            381
+          ],
+          "match_score": 0.642,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:23+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            413,
+            188,
+            289,
+            367
+          ],
+          "match_score": 0.618,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:23+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            418,
+            190,
+            294,
+            376
+          ],
+          "match_score": 0.632,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:23+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            420,
+            202,
+            292,
+            382
+          ],
+          "match_score": 0.631,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:23+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            420,
+            194,
+            285,
+            388
+          ],
+          "match_score": 0.645,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:24+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            416,
+            191,
+            293,
+            388
+          ],
+          "match_score": 0.617,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:24+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            415,
+            183,
+            295,
+            398
+          ],
+          "match_score": 0.612,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:24+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            414,
+            178,
+            291,
+            399
+          ],
+          "match_score": 0.64,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:24+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            418,
+            178,
+            281,
+            380
+          ],
+          "match_score": 0.663,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:24+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            415,
+            161,
+            261,
+            349
+          ],
+          "match_score": 0.677,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:25+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            401,
+            142,
+            267,
+            368
+          ],
+          "match_score": 0.682,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:25+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            398,
+            141,
+            258,
+            364
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:25+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            398,
+            145,
+            262,
+            354
+          ],
+          "match_score": 0.679,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:25+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            395,
+            140,
+            267,
+            363
+          ],
+          "match_score": 0.691,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:25+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            396,
+            143,
+            263,
+            372
+          ],
+          "match_score": 0.701,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:26+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            396,
+            137,
+            267,
+            381
+          ],
+          "match_score": 0.71,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:26+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            396,
+            140,
+            270,
+            381
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:26+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            398,
+            143,
+            269,
+            381
+          ],
+          "match_score": 0.684,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:26+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            397,
+            149,
+            269,
+            374
+          ],
+          "match_score": 0.688,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:26+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            401,
+            148,
+            268,
+            377
+          ],
+          "match_score": 0.696,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:27+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            401,
+            149,
+            269,
+            371
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:27+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            399,
+            150,
+            273,
+            381
+          ],
+          "match_score": 0.702,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:27+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            399,
+            153,
+            272,
+            374
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:27+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            401,
+            150,
+            271,
+            374
+          ],
+          "match_score": 0.69,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:27+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            404,
+            150,
+            267,
+            373
+          ],
+          "match_score": 0.69,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:28+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            401,
+            150,
+            270,
+            376
+          ],
+          "match_score": 0.693,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:28+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            401,
+            154,
+            269,
+            372
+          ],
+          "match_score": 0.7,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:28+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            406,
+            157,
+            265,
+            370
+          ],
+          "match_score": 0.712,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:28+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            411,
+            157,
+            262,
+            364
+          ],
+          "match_score": 0.697,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:28+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            410,
+            141,
+            269,
+            377
+          ],
+          "match_score": 0.718,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:29+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            411,
+            144,
+            262,
+            377
+          ],
+          "match_score": 0.707,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:29+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            406,
+            144,
+            266,
+            379
+          ],
+          "match_score": 0.708,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:29+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            409,
+            144,
+            264,
+            377
+          ],
+          "match_score": 0.723,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:29+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            408,
+            139,
+            266,
+            383
+          ],
+          "match_score": 0.726,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:29+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            410,
+            141,
+            263,
+            380
+          ],
+          "match_score": 0.709,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:30+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            413,
+            141,
+            261,
+            374
+          ],
+          "match_score": 0.705,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:30+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            411,
+            138,
+            264,
+            382
+          ],
+          "match_score": 0.699,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:30+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            411,
+            139,
+            264,
+            381
+          ],
+          "match_score": 0.715,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:30+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            414,
+            158,
+            257,
+            358
+          ],
+          "match_score": 0.703,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:30+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            418,
+            158,
+            252,
+            355
+          ],
+          "match_score": 0.708,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:31+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            421,
+            159,
+            255,
+            354
+          ],
+          "match_score": 0.709,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:31+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            425,
+            146,
+            255,
+            355
+          ],
+          "match_score": 0.707,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:31+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.375,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.375,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            425,
+            117,
+            254,
+            371
+          ],
+          "match_score": 0.689,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:31+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            433,
+            123,
+            244,
+            332
+          ],
+          "match_score": 0.652,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:31+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            431,
+            122,
+            245,
+            332
+          ],
+          "match_score": 0.656,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:32+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            426,
+            124,
+            249,
+            333
+          ],
+          "match_score": 0.656,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:32+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            422,
+            125,
+            257,
+            328
+          ],
+          "match_score": 0.648,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:32+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.875,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.875,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            411,
+            126,
+            254,
+            339
+          ],
+          "match_score": 0.666,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:32+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.875,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.875,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            409,
+            131,
+            257,
+            360
+          ],
+          "match_score": 0.666,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:32+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            402,
+            131,
+            263,
+            361
+          ],
+          "match_score": 0.666,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:33+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            403,
+            142,
+            264,
+            351
+          ],
+          "match_score": 0.675,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:33+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            410,
+            155,
+            259,
+            336
+          ],
+          "match_score": 0.688,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:33+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            410,
+            142,
+            264,
+            367
+          ],
+          "match_score": 0.686,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:33+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            403,
+            155,
+            265,
+            364
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:33+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            401,
+            157,
+            269,
+            368
+          ],
+          "match_score": 0.696,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:34+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            404,
+            157,
+            267,
+            366
+          ],
+          "match_score": 0.676,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:34+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            402,
+            153,
+            270,
+            369
+          ],
+          "match_score": 0.687,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:34+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            401,
+            158,
+            269,
+            366
+          ],
+          "match_score": 0.678,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:34+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            408,
+            162,
+            265,
+            367
+          ],
+          "match_score": 0.631,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:34+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            408,
+            158,
+            261,
+            377
+          ],
+          "match_score": 0.676,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            404,
+            145,
+            270,
+            385
+          ],
+          "match_score": 0.671,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            413,
+            158,
+            264,
+            377
+          ],
+          "match_score": 0.702,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            417,
+            172,
+            274,
+            378
+          ],
+          "match_score": 0.721,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "is_present": true,
+      "center_count": 2,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            415,
+            160,
+            276,
+            390
+          ],
+          "match_score": 0.701,
+          "in_center": true
+        },
+        {
+          "person_id": "Noma'lum-1",
+          "display_name": "Noma'lum-1",
+          "mood": "sad",
+          "mood_confidence": 1.0,
+          "inner_state": "qayg'u / xafa — lab past, ichki qosh, nigoh past",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            154,
+            218,
+            301,
+            424
+          ],
+          "match_score": 0.128,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "event": "present",
+      "payload": {
+        "person_id": "Noma'lum-1",
+        "at": "2026-11-29T16:45:35+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            409,
+            160,
+            264,
+            386
+          ],
+          "match_score": 0.668,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:35+05:00",
+      "event": "left_frame",
+      "payload": {
+        "person_id": "Noma'lum-1",
+        "at": "2026-11-29T16:45:35+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:36+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "upper_lip_raised",
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "upper_lip_raised",
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            422,
+            145,
+            257,
+            382
+          ],
+          "match_score": 0.682,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:36+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            439,
+            139,
+            250,
+            340
+          ],
+          "match_score": 0.622,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:36+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            437,
+            136,
+            257,
+            341
+          ],
+          "match_score": 0.659,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:36+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            423,
+            144,
+            255,
+            371
+          ],
+          "match_score": 0.693,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:36+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            413,
+            141,
+            261,
+            376
+          ],
+          "match_score": 0.703,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:37+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.875,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            405,
+            149,
+            266,
+            379
+          ],
+          "match_score": 0.726,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:37+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.875,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            395,
+            139,
+            273,
+            390
+          ],
+          "match_score": 0.736,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:37+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.75,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            404,
+            156,
+            268,
+            374
+          ],
+          "match_score": 0.711,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:37+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.625,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.625,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            400,
+            145,
+            276,
+            398
+          ],
+          "match_score": 0.706,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:37+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            403,
+            141,
+            280,
+            406
+          ],
+          "match_score": 0.727,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:38+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            404,
+            142,
+            273,
+            396
+          ],
+          "match_score": 0.702,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:38+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            403,
+            142,
+            278,
+            397
+          ],
+          "match_score": 0.725,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:38+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            404,
+            143,
+            277,
+            398
+          ],
+          "match_score": 0.71,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:38+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            402,
+            143,
+            275,
+            401
+          ],
+          "match_score": 0.692,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:38+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            404,
+            143,
+            276,
+            402
+          ],
+          "match_score": 0.707,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:39+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            402,
+            146,
+            278,
+            394
+          ],
+          "match_score": 0.703,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:39+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            403,
+            141,
+            274,
+            397
+          ],
+          "match_score": 0.698,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:39+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            408,
+            150,
+            266,
+            380
+          ],
+          "match_score": 0.66,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:39+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            405,
+            133,
+            276,
+            406
+          ],
+          "match_score": 0.69,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:39+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            405,
+            139,
+            274,
+            401
+          ],
+          "match_score": 0.698,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:40+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            407,
+            136,
+            274,
+            406
+          ],
+          "match_score": 0.675,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:40+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            404,
+            136,
+            274,
+            398
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:40+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            406,
+            137,
+            274,
+            405
+          ],
+          "match_score": 0.65,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:40+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            407,
+            140,
+            274,
+            400
+          ],
+          "match_score": 0.656,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:40+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            409,
+            138,
+            273,
+            398
+          ],
+          "match_score": 0.675,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:41+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            409,
+            140,
+            274,
+            398
+          ],
+          "match_score": 0.668,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:41+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            409,
+            143,
+            272,
+            390
+          ],
+          "match_score": 0.666,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:41+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            419,
+            151,
+            269,
+            362
+          ],
+          "match_score": 0.656,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:41+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            426,
+            128,
+            255,
+            360
+          ],
+          "match_score": 0.632,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:41+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            428,
+            121,
+            249,
+            347
+          ],
+          "match_score": 0.599,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:42+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            429,
+            120,
+            254,
+            353
+          ],
+          "match_score": 0.621,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:42+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            431,
+            122,
+            255,
+            361
+          ],
+          "match_score": 0.626,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:42+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            439,
+            126,
+            255,
+            352
+          ],
+          "match_score": 0.624,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:42+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            441,
+            130,
+            258,
+            352
+          ],
+          "match_score": 0.649,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:42+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            445,
+            114,
+            256,
+            374
+          ],
+          "match_score": 0.635,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            448,
+            129,
+            255,
+            364
+          ],
+          "match_score": 0.606,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "anger_cluster",
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            446,
+            114,
+            255,
+            384
+          ],
+          "match_score": 0.615,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "anger_cluster",
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            444,
+            113,
+            258,
+            387
+          ],
+          "match_score": 0.616,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            443,
+            128,
+            262,
+            367
+          ],
+          "match_score": 0.653,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            437,
+            132,
+            264,
+            369
+          ],
+          "match_score": 0.616,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            426,
+            124,
+            260,
+            378
+          ],
+          "match_score": 0.642,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "brow_darker",
+        "happy_cluster",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "brow_darker",
+            "happy_cluster",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            407,
+            113,
+            266,
+            387
+          ],
+          "match_score": 0.593,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "upper_lip_raised",
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "upper_lip_raised",
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            403,
+            126,
+            257,
+            357
+          ],
+          "match_score": 0.595,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            402,
+            130,
+            264,
+            331
+          ],
+          "match_score": 0.571,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.5,
+      "body_cues": [
+        "upper_lip_raised",
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.5,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "upper_lip_raised",
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            397,
+            132,
+            265,
+            331
+          ],
+          "match_score": 0.574,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "anger_cluster",
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "anger_cluster",
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            368,
+            122,
+            268,
+            360
+          ],
+          "match_score": 0.595,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            341,
+            129,
+            264,
+            357
+          ],
+          "match_score": 0.663,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            336,
+            128,
+            264,
+            355
+          ],
+          "match_score": 0.696,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.375,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.375,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            337,
+            127,
+            265,
+            338
+          ],
+          "match_score": 0.672,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.5,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.5,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            343,
+            129,
+            261,
+            337
+          ],
+          "match_score": 0.651,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.625,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            342,
+            126,
+            275,
+            353
+          ],
+          "match_score": 0.679,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.625,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            345,
+            129,
+            284,
+            353
+          ],
+          "match_score": 0.674,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.625,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            346,
+            122,
+            279,
+            362
+          ],
+          "match_score": 0.677,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            348,
+            128,
+            290,
+            358
+          ],
+          "match_score": 0.685,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            351,
+            136,
+            286,
+            350
+          ],
+          "match_score": 0.681,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            352,
+            129,
+            286,
+            370
+          ],
+          "match_score": 0.652,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            358,
+            131,
+            290,
+            355
+          ],
+          "match_score": 0.664,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            358,
+            128,
+            290,
+            356
+          ],
+          "match_score": 0.648,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            359,
+            128,
+            272,
+            357
+          ],
+          "match_score": 0.659,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.875,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            361,
+            129,
+            284,
+            352
+          ],
+          "match_score": 0.62,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            358,
+            123,
+            286,
+            358
+          ],
+          "match_score": 0.635,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            356,
+            133,
+            283,
+            347
+          ],
+          "match_score": 0.612,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            360,
+            134,
+            274,
+            326
+          ],
+          "match_score": 0.634,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            357,
+            131,
+            272,
+            338
+          ],
+          "match_score": 0.651,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            357,
+            134,
+            276,
+            347
+          ],
+          "match_score": 0.647,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            359,
+            136,
+            279,
+            340
+          ],
+          "match_score": 0.652,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 1.0,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            366,
+            136,
+            278,
+            349
+          ],
+          "match_score": 0.669,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "anger_cluster",
+        "jahl_strong",
+        "sadness_cluster",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.875,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "anger_cluster",
+            "jahl_strong",
+            "sadness_cluster",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            382,
+            141,
+            284,
+            364
+          ],
+          "match_score": 0.698,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "brow_darker",
+        "anger_cluster",
+        "jahl_strong",
+        "surprise_cluster",
+        "hayron_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.75,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "brow_darker",
+            "anger_cluster",
+            "jahl_strong",
+            "surprise_cluster",
+            "hayron_strong"
+          ],
+          "face_box": [
+            411,
+            151,
+            271,
+            373
+          ],
+          "match_score": 0.702,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "upper_lip_raised",
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.625,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "upper_lip_raised",
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            452,
+            154,
+            271,
+            371
+          ],
+          "match_score": 0.702,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "stressed",
+      "confidence": 0.5,
+      "body_cues": [
+        "lower_lids_tense",
+        "face_tension_proxy",
+        "anger_cluster",
+        "sadness_cluster",
+        "surprise_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "stressed",
+          "mood_confidence": 0.5,
+          "inner_state": "stress / qiynalgan — qosh chimirilishi, yuz tarang",
+          "body_cues": [
+            "lower_lids_tense",
+            "face_tension_proxy",
+            "anger_cluster",
+            "sadness_cluster",
+            "surprise_cluster"
+          ],
+          "face_box": [
+            520,
+            157,
+            259,
+            364
+          ],
+          "match_score": 0.664,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "surprise_cluster",
+        "hayron_strong",
+        "disgust_cluster",
+        "jirkanish_strong"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "face_tension_proxy",
+            "surprise_cluster",
+            "hayron_strong",
+            "disgust_cluster",
+            "jirkanish_strong"
+          ],
+          "face_box": [
+            578,
+            162,
+            259,
+            362
+          ],
+          "match_score": 0.654,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            593,
+            186,
+            271,
+            360
+          ],
+          "match_score": 0.654,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            577,
+            186,
+            274,
+            370
+          ],
+          "match_score": 0.59,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.5,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.5,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            571,
+            199,
+            265,
+            380
+          ],
+          "match_score": 0.525,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "surprise",
+      "confidence": 0.375,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "surprise",
+          "mood_confidence": 0.375,
+          "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            548,
+            212,
+            299,
+            367
+          ],
+          "match_score": 0.544,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.5,
+      "body_cues": [
+        "surprise_cluster",
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.5,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "surprise_cluster",
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster"
+          ],
+          "face_box": [
+            551,
+            205,
+            274,
+            391
+          ],
+          "match_score": 0.56,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.625,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.625,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            547,
+            218,
+            281,
+            381
+          ],
+          "match_score": 0.56,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.75,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.75,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            545,
+            210,
+            292,
+            383
+          ],
+          "match_score": 0.589,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.875,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.875,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            546,
+            214,
+            306,
+            364
+          ],
+          "match_score": 0.57,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.875,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.875,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            560,
+            200,
+            299,
+            370
+          ],
+          "match_score": 0.566,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.75,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.75,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            560,
+            198,
+            302,
+            376
+          ],
+          "match_score": 0.525,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.625,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.625,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            558,
+            203,
+            305,
+            367
+          ],
+          "match_score": 0.566,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.625,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.625,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            554,
+            199,
+            301,
+            372
+          ],
+          "match_score": 0.53,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "fear",
+      "confidence": 0.5,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "fear",
+          "mood_confidence": 0.5,
+          "inner_state": "qo'rquv / xavotir — ko'z tarang, qosh ko'tarilib yaqin",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            554,
+            200,
+            304,
+            370
+          ],
+          "match_score": 0.51,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.625,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.625,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            557,
+            200,
+            302,
+            371
+          ],
+          "match_score": 0.5,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.75,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.75,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            557,
+            201,
+            304,
+            372
+          ],
+          "match_score": 0.564,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            556,
+            199,
+            305,
+            370
+          ],
+          "match_score": 0.547,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            556,
+            202,
+            305,
+            365
+          ],
+          "match_score": 0.53,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            556,
+            200,
+            306,
+            375
+          ],
+          "match_score": 0.54,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            555,
+            203,
+            308,
+            372
+          ],
+          "match_score": 0.527,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            557,
+            203,
+            310,
+            369
+          ],
+          "match_score": 0.53,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            556,
+            204,
+            301,
+            365
+          ],
+          "match_score": 0.495,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            555,
+            204,
+            302,
+            362
+          ],
+          "match_score": 0.5,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            552,
+            207,
+            303,
+            366
+          ],
+          "match_score": 0.506,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            548,
+            211,
+            308,
+            368
+          ],
+          "match_score": 0.521,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            549,
+            218,
+            305,
+            361
+          ],
+          "match_score": 0.547,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            551,
+            219,
+            304,
+            363
+          ],
+          "match_score": 0.553,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 1.0,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 1.0,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            552,
+            217,
+            300,
+            357
+          ],
+          "match_score": 0.541,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "hayron_strong",
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "hayron_strong",
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "stress_cluster"
+          ],
+          "face_box": [
+            559,
+            202,
+            299,
+            374
+          ],
+          "match_score": 0.433,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "disgust",
+      "confidence": 0.875,
+      "body_cues": [
+        "fear_cluster",
+        "qorquv_strong",
+        "disgust_cluster",
+        "jirkanish_strong",
+        "stress_cluster"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "disgust",
+          "mood_confidence": 0.875,
+          "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+          "body_cues": [
+            "fear_cluster",
+            "qorquv_strong",
+            "disgust_cluster",
+            "jirkanish_strong",
+            "stress_cluster"
+          ],
+          "face_box": [
+            560,
+            202,
+            295,
+            377
+          ],
+          "match_score": 0.432,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-164518-059249",
+      "timestamp": "2026-11-29T16:45:56+05:00",
+      "event": "session_stop",
+      "payload": {
+        "duration_sec": 37.7
+      }
+    }
+  ],
+  "utterances": [],
+  "presence_gaps": [
+    {
+      "person_id": "Noma'lum-1",
+      "left_at": "2026-11-29T16:45:35+05:00",
+      "returned_at": null,
+      "duration_sec": 21.6
+    }
+  ],
+  "meta": {
+    "camera": {
+      "open": true,
+      "device_index": 0,
+      "error": null
+    },
+    "hybrid": true,
+    "multi_person": true,
+    "identities": [
+      "Davlat",
+      "Ibrohim"
+    ]
+  }
+}

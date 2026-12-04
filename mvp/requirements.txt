@@ -1,0 +1,8 @@
+opencv-python>=4.8.0
+numpy>=1.26.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+scipy>=1.11.0
+Pillow>=10.0.0
+PyYAML>=6.0
+vosk>=0.3.45

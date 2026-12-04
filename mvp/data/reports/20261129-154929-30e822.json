@@ -1,0 +1,149 @@
+{
+  "session_id": "20261129-154929-30e822",
+  "start_time": "2026-11-29T15:49:29+05:00",
+  "end_time": "2026-11-29T15:49:39+05:00",
+  "duration_sec": 9.7,
+  "duration_min": 0.16,
+  "presence": {
+    "present_sec": 9.7,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 0,
+    "gaps": []
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 43,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "stressed": {
+          "count": 39,
+          "percent": 90.7,
+          "label_uz": "stress/norozi"
+        },
+        "focused": {
+          "count": 4,
+          "percent": 9.3,
+          "label_uz": "diqqatli/faol"
+        }
+      },
+      "dominant_mood": "stressed",
+      "dominant_mood_uz": "stress/norozi",
+      "inner_state": "stress / noqulaylik",
+      "body_language_top": [
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 42
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 42
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 42
+        },
+        {
+          "cue": "mouth_active",
+          "label_uz": "og'iz faol (gapirish/ifoda)",
+          "count": 39
+        },
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 33
+        },
+        {
+          "cue": "head_tilt_side",
+          "label_uz": "bosh yonbosh (baholash/noaniqlik)",
+          "count": 12
+        },
+        {
+          "cue": "head_neutral",
+          "label_uz": "bosh odatiy holatda",
+          "count": 2
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 1
+        }
+      ],
+      "left_count": 0,
+      "gaps": [],
+      "summary": "Ibrohim: asosiy kayfiyat — stress/norozi. Ichki holat: stress / noqulaylik. Kuzatilgan kadrlar: 43. Kadrdan chiqish: 0 marta.",
+      "advice": "Stress proxy — tempo va nafas; yakka belgi emas, klaster.",
+      "approx_present_sec": 9.7,
+      "present_percent_of_session": 100.0
+    }
+  ],
+  "people_count": 1,
+  "mood_share": {
+    "stressed": {
+      "count": 39,
+      "percent": 90.7,
+      "approx_seconds": 8.8,
+      "label_uz": "stress/norozi"
+    },
+    "focused": {
+      "count": 4,
+      "percent": 9.3,
+      "approx_seconds": 0.9,
+      "label_uz": "diqqatli/faol"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "face_asymmetry",
+      "label_uz": "yuz asimmetriyasi",
+      "count": 42
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 42
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 42
+    },
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 39
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 33
+    },
+    {
+      "cue": "head_tilt_side",
+      "label_uz": "bosh yonbosh (baholash/noaniqlik)",
+      "count": 12
+    },
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 2
+    },
+    {
+      "cue": "brow_darker",
+      "label_uz": "qosh zonasi qorong'u",
+      "count": 1
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim. Umumiy asosiy kayfiyat: stress/norozi. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

@@ -1,0 +1,83 @@
+{
+  "session_id": "20261129-152508-de884f",
+  "start_time": "2026-11-29T15:25:08+05:00",
+  "end_time": "2026-11-29T15:25:55+05:00",
+  "duration_sec": 47.0,
+  "duration_min": 0.78,
+  "presence": {
+    "present_sec": 46.8,
+    "absent_sec": 0.2,
+    "present_percent": 99.6,
+    "left_count": 0,
+    "gaps": []
+  },
+  "mood_share": {
+    "stressed": {
+      "count": 101,
+      "percent": 44.1,
+      "approx_seconds": 20.6,
+      "label_uz": "stress/norozi"
+    },
+    "positive": {
+      "count": 75,
+      "percent": 32.8,
+      "approx_seconds": 15.3,
+      "label_uz": "ijobiy/mamnun"
+    },
+    "focused": {
+      "count": 53,
+      "percent": 23.1,
+      "approx_seconds": 10.8,
+      "label_uz": "diqqatli/faol"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "ijobiy/mamnun",
+    "o'rtasida": "stress/norozi",
+    "oxirida": "diqqatli/faol"
+  },
+  "body_language_top": [
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 229
+    },
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 228
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 172
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 132
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 96
+    },
+    {
+      "cue": "far_from_camera",
+      "label_uz": "kameradan uzoq",
+      "count": 57
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 2
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 100%. Asosiy kayfiyat: stress/norozi. Kadrdan chiqishlar: 0 marta. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Stress proxy ko'rinadi — nafas va tempo; bu tibbiy tashxis emas. Keyingi sessiyada mikrofon ruxsatini tekshirib, mavzuni ovozda tahlil qiling."
+}

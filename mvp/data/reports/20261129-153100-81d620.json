@@ -1,0 +1,88 @@
+{
+  "session_id": "20261129-153100-81d620",
+  "start_time": "2026-11-29T15:31:00+05:00",
+  "end_time": "2026-11-29T15:35:12+05:00",
+  "duration_sec": 252.3,
+  "duration_min": 4.21,
+  "presence": {
+    "present_sec": 243.2,
+    "absent_sec": 9.1,
+    "present_percent": 96.4,
+    "left_count": 0,
+    "gaps": []
+  },
+  "mood_share": {
+    "stressed": {
+      "count": 546,
+      "percent": 45.2,
+      "approx_seconds": 109.9,
+      "label_uz": "stress/norozi"
+    },
+    "positive": {
+      "count": 479,
+      "percent": 39.7,
+      "approx_seconds": 96.4,
+      "label_uz": "ijobiy/mamnun"
+    },
+    "focused": {
+      "count": 183,
+      "percent": 15.1,
+      "approx_seconds": 36.8,
+      "label_uz": "diqqatli/faol"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "stress/norozi",
+    "o'rtasida": "ijobiy/mamnun",
+    "oxirida": "ijobiy/mamnun"
+  },
+  "body_language_top": [
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 1174
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 1135
+    },
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 974
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 670
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 539
+    },
+    {
+      "cue": "head_up",
+      "label_uz": "bosh yuqoriga",
+      "count": 234
+    },
+    {
+      "cue": "close_to_camera",
+      "label_uz": "kameraga yaqin",
+      "count": 73
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 33
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 96%. Asosiy kayfiyat: stress/norozi. Kadrdan chiqishlar: 0 marta. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Stress proxy ko'rinadi — nafas va tempo; bu tibbiy tashxis emas. Keyingi sessiyada mikrofon ruxsatini tekshirib, mavzuni ovozda tahlil qiling."
+}

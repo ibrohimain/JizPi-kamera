@@ -1,0 +1,251 @@
+{
+  "session_id": "20261129-164518-059249",
+  "start_time": "2026-11-29T16:45:18+05:00",
+  "end_time": "2026-11-29T16:45:56+05:00",
+  "duration_sec": 37.7,
+  "duration_min": 0.63,
+  "presence": {
+    "present_sec": 37.7,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 1,
+    "gaps": [
+      {
+        "person_id": "Noma'lum-1",
+        "left_at": "2026-11-29T16:45:35+05:00",
+        "returned_at": null,
+        "duration_sec": 21.6
+      }
+    ]
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 180,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "disgust": {
+          "count": 113,
+          "percent": 62.8,
+          "label_uz": "jirkangan"
+        },
+        "surprise": {
+          "count": 34,
+          "percent": 18.9,
+          "label_uz": "hayron/hayrat"
+        },
+        "stressed": {
+          "count": 22,
+          "percent": 12.2,
+          "label_uz": "qiynalgan/stress"
+        },
+        "fear": {
+          "count": 9,
+          "percent": 5.0,
+          "label_uz": "qo'rqqan/xavotirli"
+        },
+        "focused": {
+          "count": 2,
+          "percent": 1.1,
+          "label_uz": "diqqatli/ishchi"
+        }
+      },
+      "dominant_mood": "disgust",
+      "dominant_mood_uz": "jirkangan",
+      "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+      "body_language_top": [
+        {
+          "cue": "surprise_cluster",
+          "label_uz": "hayron klasteri",
+          "count": 136
+        },
+        {
+          "cue": "hayron_strong",
+          "label_uz": "kuchli hayron belgilari",
+          "count": 134
+        },
+        {
+          "cue": "disgust_cluster",
+          "label_uz": "jirkanish klasteri",
+          "count": 126
+        },
+        {
+          "cue": "jirkanish_strong",
+          "label_uz": "kuchli jirkanish belgilari",
+          "count": 94
+        },
+        {
+          "cue": "stress_cluster",
+          "label_uz": "stress/qiynalgan klasteri",
+          "count": 85
+        },
+        {
+          "cue": "fear_cluster",
+          "label_uz": "qo'rquv/xavotir klasteri",
+          "count": 54
+        },
+        {
+          "cue": "qorquv_strong",
+          "label_uz": "kuchli qo'rquv belgilari",
+          "count": 54
+        },
+        {
+          "cue": "anger_cluster",
+          "label_uz": "jahl klasteri",
+          "count": 53
+        }
+      ],
+      "left_count": 0,
+      "gaps": [],
+      "summary": "Ibrohim: asosiy kayfiyat — jirkangan. Ichki holat: jirkanish — burun burishadi, yuqori lab ko'tariladi. Kuzatilgan kadrlar: 180. Kadrdan chiqish: 0 marta.",
+      "advice": "Jirkanish — mavzu yoki muhit noqulay bo'lishi mumkin.",
+      "approx_present_sec": 37.7,
+      "present_percent_of_session": 100.0
+    },
+    {
+      "person_id": "Noma'lum-1",
+      "display_name": "Noma'lum-1",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "sad": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "xafa/tushkun"
+        }
+      },
+      "dominant_mood": "sad",
+      "dominant_mood_uz": "xafa/tushkun",
+      "inner_state": "qayg'u / xafa — lab past, ichki qosh, nigoh past",
+      "body_language_top": [
+        {
+          "cue": "surprise_cluster",
+          "label_uz": "hayron klasteri",
+          "count": 1
+        },
+        {
+          "cue": "hayron_strong",
+          "label_uz": "kuchli hayron belgilari",
+          "count": 1
+        },
+        {
+          "cue": "fear_cluster",
+          "label_uz": "qo'rquv/xavotir klasteri",
+          "count": 1
+        },
+        {
+          "cue": "qorquv_strong",
+          "label_uz": "kuchli qo'rquv belgilari",
+          "count": 1
+        },
+        {
+          "cue": "stress_cluster",
+          "label_uz": "stress/qiynalgan klasteri",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-1",
+          "left_at": "2026-11-29T16:45:35+05:00",
+          "returned_at": null,
+          "duration_sec": 21.6
+        }
+      ],
+      "summary": "Noma'lum-1: asosiy kayfiyat — xafa/tushkun. Ichki holat: qayg'u / xafa — lab past, ichki qosh, nigoh past. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Qayg'u/xafa aniqlandi (lab past, ichki qosh yoki nigoh past) — yumshoq muloqot, bosimni kamaytirish; bu tibbiy tashxis emas.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.6
+    }
+  ],
+  "people_count": 2,
+  "mood_share": {
+    "disgust": {
+      "count": 113,
+      "percent": 62.4,
+      "approx_seconds": 23.5,
+      "label_uz": "jirkangan"
+    },
+    "surprise": {
+      "count": 34,
+      "percent": 18.8,
+      "approx_seconds": 7.1,
+      "label_uz": "hayron/hayrat"
+    },
+    "stressed": {
+      "count": 22,
+      "percent": 12.2,
+      "approx_seconds": 4.6,
+      "label_uz": "qiynalgan/stress"
+    },
+    "fear": {
+      "count": 9,
+      "percent": 5.0,
+      "approx_seconds": 1.9,
+      "label_uz": "qo'rqqan/xavotirli"
+    },
+    "focused": {
+      "count": 2,
+      "percent": 1.1,
+      "approx_seconds": 0.4,
+      "label_uz": "diqqatli/ishchi"
+    },
+    "sad": {
+      "count": 1,
+      "percent": 0.6,
+      "approx_seconds": 0.2,
+      "label_uz": "xafa/tushkun"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "surprise_cluster",
+      "label_uz": "hayron klasteri",
+      "count": 136
+    },
+    {
+      "cue": "hayron_strong",
+      "label_uz": "kuchli hayron belgilari",
+      "count": 134
+    },
+    {
+      "cue": "disgust_cluster",
+      "label_uz": "jirkanish klasteri",
+      "count": 126
+    },
+    {
+      "cue": "jirkanish_strong",
+      "label_uz": "kuchli jirkanish belgilari",
+      "count": 94
+    },
+    {
+      "cue": "stress_cluster",
+      "label_uz": "stress/qiynalgan klasteri",
+      "count": 85
+    },
+    {
+      "cue": "fear_cluster",
+      "label_uz": "qo'rquv/xavotir klasteri",
+      "count": 54
+    },
+    {
+      "cue": "qorquv_strong",
+      "label_uz": "kuchli qo'rquv belgilari",
+      "count": 54
+    },
+    {
+      "cue": "anger_cluster",
+      "label_uz": "jahl klasteri",
+      "count": 53
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim, Noma'lum-1. Umumiy asosiy kayfiyat: jirkangan. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

@@ -1,0 +1,5728 @@
+{
+  "session_id": "20261129-152313-d4d345",
+  "start_time": "2026-11-29T15:23:13+05:00",
+  "end_time": "2026-11-29T15:24:42+05:00",
+  "duration_sec": 89.5,
+  "events": [
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:13+05:00",
+      "event": "session_start",
+      "payload": {
+        "message": "Sessiya boshlandi"
+      }
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "eyes_open",
+        "mouth_active",
+        "face_tension_proxy",
+        "head_neutral"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:13+05:00",
+      "event": "present",
+      "payload": {
+        "at": "2026-11-29T15:23:13+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "eyes_open",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:16+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:16+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:16+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:17+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:17+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:17+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:17+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:17+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:18+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:18+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:18+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:18+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:18+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:19+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:19+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:19+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:19+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:19+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:20+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:20+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:20+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:20+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:20+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:21+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:21+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:21+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:21+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:21+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:22+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:22+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:22+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:22+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:22+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:23+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:23+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:23+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:23+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:23+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:24+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:24+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:24+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:24+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:24+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:25+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:25+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:25+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:25+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:25+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:26+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:26+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:26+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:26+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:26+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:27+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:27+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:27+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:27+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:27+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:28+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:28+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:28+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:28+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:28+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:29+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:29+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:29+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:29+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:29+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:30+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:30+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:30+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:30+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:30+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:31+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:31+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:31+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:31+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:31+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:32+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:32+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:32+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:32+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:32+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:33+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:33+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:33+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:33+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:33+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:34+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:34+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:34+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:34+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:34+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:35+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:35+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:35+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:35+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:35+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:36+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:36+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:36+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:36+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:36+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:37+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:37+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:37+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:37+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:37+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:38+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:38+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:38+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:38+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:38+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:39+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:39+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:39+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:39+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:39+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:40+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:40+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:40+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:40+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:40+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:41+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:41+05:00",
+      "is_present": false,
+      "mood": null,
+      "confidence": 0.0,
+      "body_cues": [
+        "not_in_frame"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:41+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:41+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:41+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:42+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:42+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:42+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:42+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:42+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:43+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:43+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:43+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:43+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:43+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:44+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:44+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:44+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:44+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:44+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:45+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:45+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:45+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:45+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:45+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:46+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:46+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.5,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:46+05:00",
+      "is_present": true,
+      "mood": "focused",
+      "confidence": 0.375,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:46+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.375,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:46+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.5,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:47+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:47+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:47+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:47+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:47+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:48+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:48+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:48+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:48+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:48+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:49+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:49+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:49+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:49+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:49+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:50+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:50+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:50+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:50+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:50+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:51+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:51+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:51+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:51+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:51+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:52+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:52+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:52+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:52+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:52+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:53+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:53+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:53+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:53+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:53+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:54+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:54+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:54+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:54+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:54+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.5,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:55+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:55+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:55+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:55+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:55+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:56+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:56+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:56+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:56+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:56+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:57+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:57+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:57+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:57+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:57+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:58+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:58+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:58+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:58+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:58+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:59+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:59+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:59+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:59+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:23:59+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:00+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:00+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:00+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:00+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:00+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:01+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:01+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:01+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:01+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:01+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:02+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:02+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:02+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:02+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:02+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:03+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:03+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:03+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:03+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:03+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:04+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:04+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:04+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:04+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:04+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:05+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:05+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:05+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:05+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:05+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:06+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:06+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:06+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:06+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:06+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:07+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:07+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:07+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:07+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:07+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:08+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:08+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:08+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:08+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:08+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:09+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "eyes_open",
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:09+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:09+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:09+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:09+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:10+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:10+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:10+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:10+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:10+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:11+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:11+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:11+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:11+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:11+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:12+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:12+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:12+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:12+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:12+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:13+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:14+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:15+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:16+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:17+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:17+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:17+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:17+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:17+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:18+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:18+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:18+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:18+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:18+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:19+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:19+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:19+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:19+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:19+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:20+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:20+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:20+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:20+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:20+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:21+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:21+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:21+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:21+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:21+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:22+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:22+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:22+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:22+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:22+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:23+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:23+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:23+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:23+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:23+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:24+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:24+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:24+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:24+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:24+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:25+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:25+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:25+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:25+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:25+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:26+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:26+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:26+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:26+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:26+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:27+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:27+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:27+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:27+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:27+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:28+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:28+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:28+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:28+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:28+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:29+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 1.0,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:29+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:29+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:29+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:29+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:30+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.625,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:30+05:00",
+      "is_present": true,
+      "mood": "positive",
+      "confidence": 0.5,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:30+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.625,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:30+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:30+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:31+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:31+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:31+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:31+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:31+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:32+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:32+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:32+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:32+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:32+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:33+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:33+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:33+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:33+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:33+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:34+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:34+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:34+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:34+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:34+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:35+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:35+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:35+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:35+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:35+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:36+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:36+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:36+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:36+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:36+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:37+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:37+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:37+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:37+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.75,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:37+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 0.875,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:38+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:38+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:38+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:38+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:38+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:39+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:39+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:39+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:39+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:39+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:40+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:40+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:40+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:40+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:40+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:41+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:41+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:41+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:41+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:41+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:42+05:00",
+      "is_present": true,
+      "mood": "stressed",
+      "confidence": 1.0,
+      "body_cues": [
+        "gaze_averted",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ]
+    },
+    {
+      "session_id": "20261129-152313-d4d345",
+      "timestamp": "2026-11-29T15:24:42+05:00",
+      "event": "session_stop",
+      "payload": {
+        "duration_sec": 89.5
+      }
+    }
+  ],
+  "utterances": [],
+  "presence_gaps": [],
+  "meta": {
+    "camera": {
+      "open": true,
+      "device_index": 0,
+      "error": null
+    },
+    "hybrid": true
+  }
+}

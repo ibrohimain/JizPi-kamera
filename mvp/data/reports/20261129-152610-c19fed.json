@@ -1,0 +1,94 @@
+{
+  "session_id": "20261129-152610-c19fed",
+  "start_time": "2026-11-29T15:26:10+05:00",
+  "end_time": "2026-11-29T15:27:42+05:00",
+  "duration_sec": 92.8,
+  "duration_min": 1.55,
+  "presence": {
+    "present_sec": 91.0,
+    "absent_sec": 1.8,
+    "present_percent": 98.0,
+    "left_count": 0,
+    "gaps": []
+  },
+  "mood_share": {
+    "fatigued": {
+      "count": 331,
+      "percent": 73.9,
+      "approx_seconds": 67.2,
+      "label_uz": "charchagan/loqayd"
+    },
+    "positive": {
+      "count": 79,
+      "percent": 17.6,
+      "approx_seconds": 16.0,
+      "label_uz": "ijobiy/mamnun"
+    },
+    "stressed": {
+      "count": 19,
+      "percent": 4.2,
+      "approx_seconds": 3.9,
+      "label_uz": "stress/norozi"
+    },
+    "focused": {
+      "count": 19,
+      "percent": 4.2,
+      "approx_seconds": 3.9,
+      "label_uz": "diqqatli/faol"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "charchagan/loqayd",
+    "o'rtasida": "charchagan/loqayd",
+    "oxirida": "ijobiy/mamnun"
+  },
+  "body_language_top": [
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 420
+    },
+    {
+      "cue": "head_down",
+      "label_uz": "bosh pastga (charchoq/salbiy proxy)",
+      "count": 331
+    },
+    {
+      "cue": "far_from_camera",
+      "label_uz": "kameradan uzoq",
+      "count": 320
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 315
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 144
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 128
+    },
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 107
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 13
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 98%. Asosiy kayfiyat: charchagan/loqayd. Kadrdan chiqishlar: 0 marta. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Charchoq belgilari bor — qisqa tanaffus va holatni to'g'rilash tavsiya etiladi. Keyingi sessiyada mikrofon ruxsatini tekshirib, mavzuni ovozda tahlil qiling."
+}

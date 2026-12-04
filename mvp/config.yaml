@@ -1,0 +1,66 @@
+# Smart Classroom Hybrid MVP — sozlamalar
+
+session:
+  absence_seconds: 6          # shuncha soniya yuz yo'q => "kadrdan chiqdi"
+  frame_interval_ms: 200      # kadr olish oralig'i
+  mood_window_size: 8         # smoothing: oxirgi N o'qish
+  body_window_size: 6
+  sample_every_n_frames: 1
+
+camera:
+  device_index: 0             # USB mini-kamera indeksi
+  width: 1280
+  height: 720
+
+audio:
+  enabled: true
+  # 2 = Микрофон (Realtek). null = tizim default. Ro'yxat: python -c "import sounddevice as sd; print(sd.query_devices())"
+  device_index: 2
+  sample_rate: 16000
+  channels: 1
+  # Gap aniqlash (VAD): energiya bo'yicha (pastroq = sezgirroq)
+  speech_rms_threshold: 0.006
+  min_speech_seconds: 0.8
+  max_utterance_seconds: 45
+  silence_end_seconds: 0.9
+  # STT: vosk | whisper | none
+  stt_engine: vosk
+  vosk_model_path: models/vosk-model-small-uz-0.22
+  # Agar o'zbek modeli bo'lmasa, small-en ishlatiladi / fallback
+  vosk_fallback_path: models/vosk-model-small-en-us-0.15
+  language_hint: uz
+
+mood_labels:
+  - happy
+  - sad
+  - neutral
+  - angry
+  - surprise
+  - fear
+  - disgust
+  - focused
+  - fatigued
+  - positive
+  - stressed
+  - withdrawn
+  - absent
+
+identity:
+  dir: data/identities
+  # 0 = butun kadr (full). >0 bo'lsa chetdan foiz kesiladi
+  center_margin: 0
+  monitor_mode: full
+  # SFace cosine threshold (OpenCV default ~0.363)
+  match_threshold: 0.363
+  max_people: 8
+
+paths:
+  data_dir: data
+  sessions_dir: data/sessions
+  reports_dir: data/reports
+  identities_dir: data/identities
+
+ui:
+  window_title: "EduVision Hybrid MVP"
+  preview_width: 640
+  preview_height: 360

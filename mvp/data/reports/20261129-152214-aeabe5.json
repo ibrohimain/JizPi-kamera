@@ -1,0 +1,88 @@
+{
+  "session_id": "20261129-152214-aeabe5",
+  "start_time": "2026-11-29T15:22:14+05:00",
+  "end_time": "2026-11-29T15:22:50+05:00",
+  "duration_sec": 36.3,
+  "duration_min": 0.6,
+  "presence": {
+    "present_sec": 35.7,
+    "absent_sec": 0.6,
+    "present_percent": 98.3,
+    "left_count": 0,
+    "gaps": []
+  },
+  "mood_share": {
+    "positive": {
+      "count": 92,
+      "percent": 53.5,
+      "approx_seconds": 19.1,
+      "label_uz": "ijobiy/mamnun"
+    },
+    "focused": {
+      "count": 76,
+      "percent": 44.2,
+      "approx_seconds": 15.8,
+      "label_uz": "diqqatli/faol"
+    },
+    "fatigued": {
+      "count": 4,
+      "percent": 2.3,
+      "approx_seconds": 0.8,
+      "label_uz": "charchagan/loqayd"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "diqqatli/faol",
+    "o'rtasida": "ijobiy/mamnun",
+    "oxirida": "ijobiy/mamnun"
+  },
+  "body_language_top": [
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 171
+    },
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 170
+    },
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 169
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 168
+    },
+    {
+      "cue": "gaze_averted",
+      "label_uz": "nigoh chetga",
+      "count": 3
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 2
+    },
+    {
+      "cue": "head_down",
+      "label_uz": "bosh pastga (charchoq/salbiy proxy)",
+      "count": 2
+    },
+    {
+      "cue": "far_from_camera",
+      "label_uz": "kameradan uzoq",
+      "count": 2
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 98%. Asosiy kayfiyat: ijobiy/mamnun. Kadrdan chiqishlar: 0 marta. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Keyingi sessiyada mikrofon ruxsatini tekshirib, mavzuni ovozda tahlil qiling."
+}

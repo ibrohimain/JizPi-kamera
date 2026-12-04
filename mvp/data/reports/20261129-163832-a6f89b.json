@@ -1,0 +1,519 @@
+{
+  "session_id": "20261129-163832-a6f89b",
+  "start_time": "2026-11-29T16:38:32+05:00",
+  "end_time": "2026-11-29T16:39:10+05:00",
+  "duration_sec": 38.3,
+  "duration_min": 0.64,
+  "presence": {
+    "present_sec": 38.3,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 6,
+    "gaps": [
+      {
+        "person_id": "Davlat",
+        "left_at": "2026-11-29T16:38:57+05:00",
+        "returned_at": "2026-11-29T16:39:02+05:00",
+        "duration_sec": 5.5
+      },
+      {
+        "person_id": "Noma'lum-3",
+        "left_at": "2026-11-29T16:38:39+05:00",
+        "returned_at": null,
+        "duration_sec": 31.8
+      },
+      {
+        "person_id": "Noma'lum-4",
+        "left_at": "2026-11-29T16:38:57+05:00",
+        "returned_at": null,
+        "duration_sec": 13.8
+      },
+      {
+        "person_id": "Noma'lum-5",
+        "left_at": "2026-11-29T16:39:02+05:00",
+        "returned_at": null,
+        "duration_sec": 8.8
+      },
+      {
+        "person_id": "Davlat",
+        "left_at": "2026-11-29T16:39:06+05:00",
+        "returned_at": null,
+        "duration_sec": 4.8
+      },
+      {
+        "person_id": "Noma'lum-6",
+        "left_at": "2026-11-29T16:39:06+05:00",
+        "returned_at": null,
+        "duration_sec": 4.8
+      }
+    ]
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 185,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "disgust": {
+          "count": 108,
+          "percent": 58.4,
+          "label_uz": "jirkangan"
+        },
+        "sad": {
+          "count": 61,
+          "percent": 33.0,
+          "label_uz": "xafa/tushkun"
+        },
+        "happy": {
+          "count": 9,
+          "percent": 4.9,
+          "label_uz": "xursand/mamnun"
+        },
+        "surprise": {
+          "count": 7,
+          "percent": 3.8,
+          "label_uz": "hayron/hayrat"
+        }
+      },
+      "dominant_mood": "disgust",
+      "dominant_mood_uz": "jirkangan",
+      "inner_state": "jirkangan — noqulaylik yoki rad etish",
+      "body_language_top": [
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 182
+        },
+        {
+          "cue": "surprise_cluster",
+          "label_uz": "hayron klasteri",
+          "count": 150
+        },
+        {
+          "cue": "lower_lids_tense",
+          "label_uz": "pastki qovoq zo'riqishi",
+          "count": 143
+        },
+        {
+          "cue": "sadness_cluster",
+          "label_uz": "qayg'u/xafa klasteri",
+          "count": 137
+        },
+        {
+          "cue": "anger_cluster",
+          "label_uz": "jahl klasteri",
+          "count": 74
+        },
+        {
+          "cue": "nose_wrinkle",
+          "label_uz": "burun ajinlari (jirkanish)",
+          "count": 69
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 52
+        },
+        {
+          "cue": "teeth_visible_proxy",
+          "label_uz": "tishlar ko'rinishi",
+          "count": 36
+        }
+      ],
+      "left_count": 0,
+      "gaps": [],
+      "summary": "Ibrohim: asosiy kayfiyat — jirkangan. Ichki holat: jirkangan — noqulaylik yoki rad etish. Kuzatilgan kadrlar: 185. Kadrdan chiqish: 0 marta.",
+      "advice": "Jirkanish klasteri — mavzu yoki muhit noqulay bo'lishi mumkin.",
+      "approx_present_sec": 38.3,
+      "present_percent_of_session": 100.0
+    },
+    {
+      "person_id": "Davlat",
+      "display_name": "Davlat",
+      "frames_seen": 109,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "disgust": {
+          "count": 49,
+          "percent": 45.0,
+          "label_uz": "jirkangan"
+        },
+        "surprise": {
+          "count": 31,
+          "percent": 28.4,
+          "label_uz": "hayron/hayrat"
+        },
+        "sad": {
+          "count": 29,
+          "percent": 26.6,
+          "label_uz": "xafa/tushkun"
+        }
+      },
+      "dominant_mood": "disgust",
+      "dominant_mood_uz": "jirkangan",
+      "inner_state": "jirkangan — noqulaylik yoki rad etish",
+      "body_language_top": [
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 109
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 93
+        },
+        {
+          "cue": "lower_lids_tense",
+          "label_uz": "pastki qovoq zo'riqishi",
+          "count": 81
+        },
+        {
+          "cue": "sadness_cluster",
+          "label_uz": "qayg'u/xafa klasteri",
+          "count": 76
+        },
+        {
+          "cue": "surprise_cluster",
+          "label_uz": "hayron klasteri",
+          "count": 47
+        },
+        {
+          "cue": "teeth_visible_proxy",
+          "label_uz": "tishlar ko'rinishi",
+          "count": 39
+        },
+        {
+          "cue": "upper_lip_raised",
+          "label_uz": "tepa lab ko'tarilgan",
+          "count": 29
+        },
+        {
+          "cue": "inner_brow_raise_proxy",
+          "label_uz": "ichki qosh ko'tarilishi (qayg'u)",
+          "count": 18
+        }
+      ],
+      "left_count": 2,
+      "gaps": [
+        {
+          "person_id": "Davlat",
+          "left_at": "2026-11-29T16:38:57+05:00",
+          "returned_at": "2026-11-29T16:39:02+05:00",
+          "duration_sec": 5.5
+        },
+        {
+          "person_id": "Davlat",
+          "left_at": "2026-11-29T16:39:06+05:00",
+          "returned_at": null,
+          "duration_sec": 4.8
+        }
+      ],
+      "summary": "Davlat: asosiy kayfiyat — jirkangan. Ichki holat: jirkangan — noqulaylik yoki rad etish. Kuzatilgan kadrlar: 109. Kadrdan chiqish: 2 marta.",
+      "advice": "Jirkanish klasteri — mavzu yoki muhit noqulay bo'lishi mumkin.",
+      "approx_present_sec": 22.6,
+      "present_percent_of_session": 58.9
+    },
+    {
+      "person_id": "Noma'lum-3",
+      "display_name": "Noma'lum-3",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "surprise": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "hayron/hayrat"
+        }
+      },
+      "dominant_mood": "surprise",
+      "dominant_mood_uz": "hayron/hayrat",
+      "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+      "body_language_top": [
+        {
+          "cue": "mouth_open",
+          "label_uz": "og'iz ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_wide",
+          "label_uz": "ko'zlar keng ochiq",
+          "count": 1
+        },
+        {
+          "cue": "brows_raised",
+          "label_uz": "qoshlar yuqoriga",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-3",
+          "left_at": "2026-11-29T16:38:39+05:00",
+          "returned_at": null,
+          "duration_sec": 31.8
+        }
+      ],
+      "summary": "Noma'lum-3: asosiy kayfiyat — hayron/hayrat. Ichki holat: hayron / hayrat — kutilmagan ma'lumot. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Umumiy holat barqaror ko'rinadi.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.5
+    },
+    {
+      "person_id": "Noma'lum-4",
+      "display_name": "Noma'lum-4",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "surprise": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "hayron/hayrat"
+        }
+      },
+      "dominant_mood": "surprise",
+      "dominant_mood_uz": "hayron/hayrat",
+      "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+      "body_language_top": [
+        {
+          "cue": "mouth_open",
+          "label_uz": "og'iz ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_wide",
+          "label_uz": "ko'zlar keng ochiq",
+          "count": 1
+        },
+        {
+          "cue": "brows_raised",
+          "label_uz": "qoshlar yuqoriga",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-4",
+          "left_at": "2026-11-29T16:38:57+05:00",
+          "returned_at": null,
+          "duration_sec": 13.8
+        }
+      ],
+      "summary": "Noma'lum-4: asosiy kayfiyat — hayron/hayrat. Ichki holat: hayron / hayrat — kutilmagan ma'lumot. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Umumiy holat barqaror ko'rinadi.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.5
+    },
+    {
+      "person_id": "Noma'lum-5",
+      "display_name": "Noma'lum-5",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "surprise": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "hayron/hayrat"
+        }
+      },
+      "dominant_mood": "surprise",
+      "dominant_mood_uz": "hayron/hayrat",
+      "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+      "body_language_top": [
+        {
+          "cue": "mouth_open",
+          "label_uz": "og'iz ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_wide",
+          "label_uz": "ko'zlar keng ochiq",
+          "count": 1
+        },
+        {
+          "cue": "brows_raised",
+          "label_uz": "qoshlar yuqoriga",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-5",
+          "left_at": "2026-11-29T16:39:02+05:00",
+          "returned_at": null,
+          "duration_sec": 8.8
+        }
+      ],
+      "summary": "Noma'lum-5: asosiy kayfiyat — hayron/hayrat. Ichki holat: hayron / hayrat — kutilmagan ma'lumot. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Umumiy holat barqaror ko'rinadi.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.5
+    },
+    {
+      "person_id": "Noma'lum-6",
+      "display_name": "Noma'lum-6",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "surprise": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "hayron/hayrat"
+        }
+      },
+      "dominant_mood": "surprise",
+      "dominant_mood_uz": "hayron/hayrat",
+      "inner_state": "hayron / hayrat — kutilmagan ma'lumot",
+      "body_language_top": [
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_wide",
+          "label_uz": "ko'zlar keng ochiq",
+          "count": 1
+        },
+        {
+          "cue": "brows_raised",
+          "label_uz": "qoshlar yuqoriga",
+          "count": 1
+        },
+        {
+          "cue": "inner_brow_raise_proxy",
+          "label_uz": "ichki qosh ko'tarilishi (qayg'u)",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-6",
+          "left_at": "2026-11-29T16:39:06+05:00",
+          "returned_at": null,
+          "duration_sec": 4.8
+        }
+      ],
+      "summary": "Noma'lum-6: asosiy kayfiyat — hayron/hayrat. Ichki holat: hayron / hayrat — kutilmagan ma'lumot. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Umumiy holat barqaror ko'rinadi.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.5
+    }
+  ],
+  "people_count": 6,
+  "mood_share": {
+    "disgust": {
+      "count": 157,
+      "percent": 52.7,
+      "approx_seconds": 20.2,
+      "label_uz": "jirkangan"
+    },
+    "sad": {
+      "count": 90,
+      "percent": 30.2,
+      "approx_seconds": 11.6,
+      "label_uz": "xafa/tushkun"
+    },
+    "surprise": {
+      "count": 42,
+      "percent": 14.1,
+      "approx_seconds": 5.4,
+      "label_uz": "hayron/hayrat"
+    },
+    "happy": {
+      "count": 9,
+      "percent": 3.0,
+      "approx_seconds": 1.2,
+      "label_uz": "xursand/mamnun"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 182
+    },
+    {
+      "cue": "surprise_cluster",
+      "label_uz": "hayron klasteri",
+      "count": 150
+    },
+    {
+      "cue": "lower_lids_tense",
+      "label_uz": "pastki qovoq zo'riqishi",
+      "count": 143
+    },
+    {
+      "cue": "sadness_cluster",
+      "label_uz": "qayg'u/xafa klasteri",
+      "count": 137
+    },
+    {
+      "cue": "anger_cluster",
+      "label_uz": "jahl klasteri",
+      "count": 74
+    },
+    {
+      "cue": "nose_wrinkle",
+      "label_uz": "burun ajinlari (jirkanish)",
+      "count": 69
+    },
+    {
+      "cue": "brow_darker",
+      "label_uz": "qosh zonasi qorong'u",
+      "count": 52
+    },
+    {
+      "cue": "teeth_visible_proxy",
+      "label_uz": "tishlar ko'rinishi",
+      "count": 36
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim, Davlat, Noma'lum-3, Noma'lum-4, Noma'lum-5, Noma'lum-6. Umumiy asosiy kayfiyat: jirkangan. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

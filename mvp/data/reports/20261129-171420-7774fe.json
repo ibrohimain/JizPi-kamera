@@ -1,0 +1,160 @@
+{
+  "session_id": "20261129-171420-7774fe",
+  "start_time": "2026-11-29T17:14:20+05:00",
+  "end_time": "2026-11-29T17:14:40+05:00",
+  "duration_sec": 20.2,
+  "duration_min": 0.34,
+  "presence": {
+    "present_sec": 20.2,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 0,
+    "gaps": []
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 94,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "disgust": {
+          "count": 80,
+          "percent": 85.1,
+          "label_uz": "jirkangan"
+        },
+        "surprise": {
+          "count": 9,
+          "percent": 9.6,
+          "label_uz": "hayron/hayrat"
+        },
+        "fear": {
+          "count": 5,
+          "percent": 5.3,
+          "label_uz": "qo'rqqan/xavotirli"
+        }
+      },
+      "dominant_mood": "disgust",
+      "dominant_mood_uz": "jirkangan",
+      "inner_state": "jirkanish — burun burishadi, yuqori lab ko'tariladi",
+      "body_language_top": [
+        {
+          "cue": "disgust_cluster",
+          "label_uz": "jirkanish klasteri",
+          "count": 89
+        },
+        {
+          "cue": "jirkanish_strong",
+          "label_uz": "kuchli jirkanish belgilari",
+          "count": 73
+        },
+        {
+          "cue": "hayron_strong",
+          "label_uz": "kuchli hayron belgilari",
+          "count": 64
+        },
+        {
+          "cue": "surprise_cluster",
+          "label_uz": "hayron klasteri",
+          "count": 56
+        },
+        {
+          "cue": "stress_cluster",
+          "label_uz": "stress/qiynalgan klasteri",
+          "count": 52
+        },
+        {
+          "cue": "fear_cluster",
+          "label_uz": "qo'rquv/xavotir klasteri",
+          "count": 42
+        },
+        {
+          "cue": "qorquv_strong",
+          "label_uz": "kuchli qo'rquv belgilari",
+          "count": 42
+        },
+        {
+          "cue": "sadness_cluster",
+          "label_uz": "qayg'u/xafa klasteri",
+          "count": 14
+        }
+      ],
+      "left_count": 0,
+      "gaps": [],
+      "summary": "Ibrohim: asosiy kayfiyat — jirkangan. Ichki holat: jirkanish — burun burishadi, yuqori lab ko'tariladi. Kuzatilgan kadrlar: 94. Kadrdan chiqish: 0 marta.",
+      "advice": "Jirkanish — mavzu yoki muhit noqulay bo'lishi mumkin.",
+      "approx_present_sec": 20.2,
+      "present_percent_of_session": 100.0
+    }
+  ],
+  "people_count": 1,
+  "mood_share": {
+    "disgust": {
+      "count": 80,
+      "percent": 85.1,
+      "approx_seconds": 17.2,
+      "label_uz": "jirkangan"
+    },
+    "surprise": {
+      "count": 9,
+      "percent": 9.6,
+      "approx_seconds": 1.9,
+      "label_uz": "hayron/hayrat"
+    },
+    "fear": {
+      "count": 5,
+      "percent": 5.3,
+      "approx_seconds": 1.1,
+      "label_uz": "qo'rqqan/xavotirli"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "disgust_cluster",
+      "label_uz": "jirkanish klasteri",
+      "count": 89
+    },
+    {
+      "cue": "jirkanish_strong",
+      "label_uz": "kuchli jirkanish belgilari",
+      "count": 73
+    },
+    {
+      "cue": "hayron_strong",
+      "label_uz": "kuchli hayron belgilari",
+      "count": 64
+    },
+    {
+      "cue": "surprise_cluster",
+      "label_uz": "hayron klasteri",
+      "count": 56
+    },
+    {
+      "cue": "stress_cluster",
+      "label_uz": "stress/qiynalgan klasteri",
+      "count": 52
+    },
+    {
+      "cue": "fear_cluster",
+      "label_uz": "qo'rquv/xavotir klasteri",
+      "count": 42
+    },
+    {
+      "cue": "qorquv_strong",
+      "label_uz": "kuchli qo'rquv belgilari",
+      "count": 42
+    },
+    {
+      "cue": "sadness_cluster",
+      "label_uz": "qayg'u/xafa klasteri",
+      "count": 14
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim. Umumiy asosiy kayfiyat: jirkangan. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

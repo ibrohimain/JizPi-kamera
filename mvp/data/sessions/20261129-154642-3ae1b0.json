@@ -1,0 +1,3322 @@
+{
+  "session_id": "20261129-154642-3ae1b0",
+  "start_time": "2026-11-29T15:46:42+05:00",
+  "end_time": "2026-11-29T15:47:00+05:00",
+  "duration_sec": 17.7,
+  "events": [
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:42+05:00",
+      "event": "session_start",
+      "payload": {
+        "message": "Sessiya boshlandi"
+      }
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "face_tension_proxy",
+        "brow_darker",
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "face_tension_proxy",
+            "brow_darker",
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active"
+          ],
+          "face_box": [
+            565,
+            139,
+            212,
+            321
+          ],
+          "match_score": 0.571,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "event": "present",
+      "payload": {
+        "person_id": "Ibrohim",
+        "at": "2026-11-29T15:46:43+05:00"
+      }
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "mouth_active",
+        "eyes_open",
+        "head_neutral",
+        "seated_distance_ok"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "mouth_active",
+            "eyes_open",
+            "head_neutral",
+            "seated_distance_ok"
+          ],
+          "face_box": [
+            576,
+            141,
+            201,
+            328
+          ],
+          "match_score": 0.479,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            578,
+            149,
+            217,
+            312
+          ],
+          "match_score": 0.665,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            152,
+            217,
+            304
+          ],
+          "match_score": 0.649,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:43+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            156,
+            218,
+            297
+          ],
+          "match_score": 0.63,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            152,
+            221,
+            304
+          ],
+          "match_score": 0.634,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.875,
+      "body_cues": [
+        "brow_darker",
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.875,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "brow_darker",
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            154,
+            221,
+            302
+          ],
+          "match_score": 0.639,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "brow_darker",
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "brow_darker",
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            153,
+            226,
+            310
+          ],
+          "match_score": 0.65,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            152,
+            230,
+            307
+          ],
+          "match_score": 0.627,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:44+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            149,
+            232,
+            316
+          ],
+          "match_score": 0.614,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            147,
+            228,
+            322
+          ],
+          "match_score": 0.625,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            151,
+            231,
+            317
+          ],
+          "match_score": 0.622,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            154,
+            229,
+            311
+          ],
+          "match_score": 0.618,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            153,
+            231,
+            312
+          ],
+          "match_score": 0.619,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:45+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            149,
+            226,
+            314
+          ],
+          "match_score": 0.619,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            150,
+            231,
+            314
+          ],
+          "match_score": 0.626,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            153,
+            232,
+            309
+          ],
+          "match_score": 0.592,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            149,
+            230,
+            316
+          ],
+          "match_score": 0.608,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            148,
+            233,
+            322
+          ],
+          "match_score": 0.613,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:46+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            146,
+            235,
+            324
+          ],
+          "match_score": 0.62,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            578,
+            148,
+            231,
+            322
+          ],
+          "match_score": 0.618,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            577,
+            148,
+            231,
+            321
+          ],
+          "match_score": 0.594,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            150,
+            230,
+            319
+          ],
+          "match_score": 0.602,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            147,
+            230,
+            316
+          ],
+          "match_score": 0.588,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:47+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            150,
+            235,
+            312
+          ],
+          "match_score": 0.609,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            148,
+            230,
+            313
+          ],
+          "match_score": 0.612,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            148,
+            227,
+            312
+          ],
+          "match_score": 0.617,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            150,
+            234,
+            314
+          ],
+          "match_score": 0.607,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            151,
+            230,
+            313
+          ],
+          "match_score": 0.598,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:48+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            156,
+            227,
+            303
+          ],
+          "match_score": 0.6,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            147,
+            230,
+            315
+          ],
+          "match_score": 0.596,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            573,
+            148,
+            228,
+            310
+          ],
+          "match_score": 0.617,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            143,
+            229,
+            318
+          ],
+          "match_score": 0.63,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            145,
+            233,
+            324
+          ],
+          "match_score": 0.642,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:49+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            145,
+            231,
+            318
+          ],
+          "match_score": 0.639,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            143,
+            236,
+            322
+          ],
+          "match_score": 0.611,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            144,
+            236,
+            324
+          ],
+          "match_score": 0.63,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            573,
+            144,
+            238,
+            324
+          ],
+          "match_score": 0.622,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            143,
+            231,
+            327
+          ],
+          "match_score": 0.63,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:50+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            143,
+            232,
+            319
+          ],
+          "match_score": 0.613,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            153,
+            226,
+            304
+          ],
+          "match_score": 0.603,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            149,
+            239,
+            320
+          ],
+          "match_score": 0.611,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            147,
+            238,
+            320
+          ],
+          "match_score": 0.615,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            573,
+            149,
+            241,
+            315
+          ],
+          "match_score": 0.607,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:51+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            145,
+            239,
+            326
+          ],
+          "match_score": 0.584,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            144,
+            235,
+            327
+          ],
+          "match_score": 0.614,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            153,
+            230,
+            314
+          ],
+          "match_score": 0.627,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            147,
+            231,
+            328
+          ],
+          "match_score": 0.643,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            575,
+            147,
+            236,
+            328
+          ],
+          "match_score": 0.643,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:52+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            151,
+            232,
+            319
+          ],
+          "match_score": 0.614,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            574,
+            148,
+            229,
+            313
+          ],
+          "match_score": 0.647,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            576,
+            149,
+            226,
+            320
+          ],
+          "match_score": 0.636,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            581,
+            148,
+            221,
+            319
+          ],
+          "match_score": 0.627,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            596,
+            159,
+            222,
+            296
+          ],
+          "match_score": 0.648,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:53+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.875,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.875,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            628,
+            159,
+            204,
+            260
+          ],
+          "match_score": 0.543,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            644,
+            157,
+            200,
+            266
+          ],
+          "match_score": 0.465,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_up",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_up",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            628,
+            154,
+            208,
+            266
+          ],
+          "match_score": 0.536,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            617,
+            168,
+            185,
+            269
+          ],
+          "match_score": 0.626,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            598,
+            171,
+            198,
+            268
+          ],
+          "match_score": 0.589,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:54+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            580,
+            175,
+            217,
+            292
+          ],
+          "match_score": 0.663,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            565,
+            171,
+            234,
+            300
+          ],
+          "match_score": 0.599,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.625,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.625,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            568,
+            170,
+            226,
+            295
+          ],
+          "match_score": 0.561,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.75,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.75,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            601,
+            172,
+            219,
+            285
+          ],
+          "match_score": 0.694,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 0.875,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 0.875,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            618,
+            169,
+            222,
+            297
+          ],
+          "match_score": 0.616,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:55+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            625,
+            166,
+            226,
+            302
+          ],
+          "match_score": 0.647,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            625,
+            163,
+            238,
+            310
+          ],
+          "match_score": 0.642,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            620,
+            168,
+            238,
+            301
+          ],
+          "match_score": 0.672,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            613,
+            158,
+            231,
+            325
+          ],
+          "match_score": 0.65,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            607,
+            163,
+            229,
+            314
+          ],
+          "match_score": 0.649,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:56+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            607,
+            162,
+            221,
+            327
+          ],
+          "match_score": 0.657,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:57+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            600,
+            168,
+            225,
+            302
+          ],
+          "match_score": 0.676,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:57+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            599,
+            166,
+            234,
+            309
+          ],
+          "match_score": 0.676,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:57+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            598,
+            165,
+            232,
+            312
+          ],
+          "match_score": 0.669,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:57+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            596,
+            166,
+            230,
+            313
+          ],
+          "match_score": 0.653,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:57+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            594,
+            166,
+            232,
+            316
+          ],
+          "match_score": 0.666,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:58+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            592,
+            168,
+            227,
+            310
+          ],
+          "match_score": 0.662,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:58+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            592,
+            169,
+            237,
+            316
+          ],
+          "match_score": 0.637,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:58+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            590,
+            161,
+            240,
+            329
+          ],
+          "match_score": 0.646,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:58+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            592,
+            166,
+            231,
+            323
+          ],
+          "match_score": 0.641,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:58+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            587,
+            170,
+            240,
+            302
+          ],
+          "match_score": 0.604,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:59+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "brow_darker",
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "brow_darker",
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            581,
+            162,
+            215,
+            304
+          ],
+          "match_score": 0.578,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:59+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "brow_darker",
+        "head_neutral",
+        "seated_distance_ok",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "brow_darker",
+            "head_neutral",
+            "seated_distance_ok",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            569,
+            149,
+            218,
+            324
+          ],
+          "match_score": 0.59,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:59+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "head_neutral",
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "head_neutral",
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            573,
+            160,
+            209,
+            309
+          ],
+          "match_score": 0.563,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:46:59+05:00",
+      "is_present": true,
+      "center_count": 1,
+      "mood": "focused",
+      "confidence": 1.0,
+      "body_cues": [
+        "seated_distance_ok",
+        "mouth_active",
+        "eyes_open",
+        "face_asymmetry",
+        "face_tension_proxy"
+      ],
+      "people": [
+        {
+          "person_id": "Ibrohim",
+          "display_name": "Ibrohim",
+          "mood": "focused",
+          "mood_confidence": 1.0,
+          "inner_state": "diqqat / ochiq ishtirok",
+          "body_cues": [
+            "seated_distance_ok",
+            "mouth_active",
+            "eyes_open",
+            "face_asymmetry",
+            "face_tension_proxy"
+          ],
+          "face_box": [
+            568,
+            162,
+            214,
+            309
+          ],
+          "match_score": 0.568,
+          "in_center": true
+        }
+      ]
+    },
+    {
+      "session_id": "20261129-154642-3ae1b0",
+      "timestamp": "2026-11-29T15:47:00+05:00",
+      "event": "session_stop",
+      "payload": {
+        "duration_sec": 17.7
+      }
+    }
+  ],
+  "utterances": [],
+  "presence_gaps": [],
+  "meta": {
+    "camera": {
+      "open": true,
+      "device_index": 0,
+      "error": null
+    },
+    "hybrid": true,
+    "multi_person": true,
+    "identities": [
+      "Davlat",
+      "Ibrohim"
+    ]
+  }
+}

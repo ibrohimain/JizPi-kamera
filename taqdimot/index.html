@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EduVision AI — loyiha taqdimoti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,680&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #101c2b;
+    --navy2: #173044;
+    --ink: #1b2836;
+    --cream: #f4efe6;
+    --cream2: #e9e1d2;
+    --gold: #c6a36a;
+    --gold2: #8d6b34;
+    --teal: #1d6f68;
+    --teal-soft: #e6f3f1;
+    --muted: #5d6c7b;
+    --line: rgba(27, 40, 54, 0.12);
+    --red: #8d3e3e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #070c12; color: var(--ink); font-family: Manrope, "Segoe UI", sans-serif; }
+  button, body { font-family: inherit; }
+  #deck {
+    width: 1600px; height: 900px;
+    position: absolute; left: 50%; top: 50%;
+    margin: -450px 0 0 -800px;
+    transform-origin: center center;
+    background: var(--navy);
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0,0,0,.45);
+  }
+  .slide { display: none; position: absolute; inset: 0; overflow: hidden; }
+  .slide.on { display: block; }
+  h1, h2, h3 { font-family: Literata, Georgia, serif; font-weight: 560; margin: 0; letter-spacing: -0.02em; }
+  p { margin: 0; }
+  .kicker {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gold2);
+  }
+  .dark .kicker { color: var(--gold); }
+  .pad { height: 100%; padding: 46px 58px 70px; }
+  .bg {
+    position: absolute; inset: 0;
+    background-size: cover; background-position: center;
+  }
+  .veil {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(10,18,28,.92) 0%, rgba(10,18,28,.78) 42%, rgba(10,18,28,.28) 100%);
+  }
+  .veil.bottom {
+    background: linear-gradient(180deg, rgba(10,18,28,.15) 0%, rgba(10,18,28,.88) 70%);
+  }
+
+  /* chrome */
+  .chrome {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 8;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 42px; padding: 0 108px; pointer-events: none;
+    background: rgba(8, 12, 18, .78); color: rgba(255,255,255,.82);
+    font-size: 13px; letter-spacing: .04em;
+  }
+  .progress {
+    position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 9;
+    background: rgba(255,255,255,.12);
+  }
+  .slide.light .progress { background: rgba(27,40,54,.08); }
+  #bar { height: 100%; width: 0; background: var(--gold); }
+
+  .arrow {
+    position: absolute; bottom: 4px; z-index: 20;
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.22);
+    background: transparent; color: white;
+    font-size: 26px; line-height: 1; cursor: pointer;
+  }
+  .arrow:hover { background: rgba(255,255,255,.12); }
+  #prev { left: 14px; } #next { right: 14px; }
+
+  /* cover */
+  .cover-copy { position: relative; z-index: 2; max-width: 860px; padding: 78px 72px; color: white; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+  .cover-copy h1 { font-size: 84px; line-height: .95; color: white; }
+  .cover-copy .lead { margin-top: 22px; font-size: 26px; line-height: 1.35; max-width: 740px; color: rgba(255,255,255,.88); }
+  .chips { display: flex; gap: 10px; margin-top: 32px; flex-wrap: wrap; }
+  .chip { border: 1px solid rgba(198,163,106,.55); color: #f3e6cf; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+  .who { margin-top: auto; padding-top: 28px; font-size: 15px; color: rgba(255,255,255,.7); }
+
+  /* split */
+  .split { display: grid; grid-template-columns: 1.05fr .95fr; height: 100%; }
+  .split.reverse { grid-template-columns: .95fr 1.05fr; }
+  .photo { background-size: cover; background-position: center; position: relative; }
+  .photo .cap {
+    position: absolute; left: 16px; right: 16px; bottom: 54px;
+    color: white; font-size: 13px; background: rgba(10,18,28,.55);
+    padding: 8px 12px; border-radius: 8px; backdrop-filter: blur(6px);
+  }
+  .panel { padding: 48px 48px 72px; }
+  .panel.dark { background: var(--navy); color: white; }
+  .panel.cream { background: var(--cream); }
+  .panel h2 { font-size: 42px; line-height: 1.08; margin: 12px 0 18px; }
+  .panel.dark h2 { color: white; }
+  .panel .sub { font-size: 18px; line-height: 1.45; color: var(--muted); }
+  .panel.dark .sub { color: rgba(255,255,255,.78); }
+
+  ul.clean { list-style: none; padding: 0; margin: 18px 0 0; }
+  ul.clean li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; margin: 0 0 12px; font-size: 17px; line-height: 1.35; }
+  ul.clean .n { color: var(--gold2); font-weight: 700; }
+  .panel.dark ul.clean .n { color: var(--gold); }
+
+  /* number grid */
+  .cream-page { background: var(--cream); height: 100%; }
+  .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
+  .card {
+    background: white; border-radius: 16px; padding: 22px 22px 18px;
+    box-shadow: 0 1px 0 rgba(27,40,54,.04);
+    border: 1px solid rgba(27,40,54,.06);
+  }
+  .card .num { font-family: Literata, Georgia, serif; font-size: 40px; color: var(--navy); line-height: 1; }
+  .card h3 { font-size: 22px; margin: 8px 0 6px; }
+  .card p { font-size: 15.5px; line-height: 1.4; color: var(--muted); }
+  .card.alert { background: #f8efe8; }
+  .card.alert .num { color: var(--red); }
+
+  .why-top { height: 250px; background-size: cover; background-position: center 40%; position: relative; }
+  .why-top .label {
+    position: absolute; left: 28px; bottom: 16px; display: flex; gap: 8px;
+  }
+  .why-top .label span {
+    background: rgba(16,28,43,.78); color: #f4efe6; font-size: 13px; font-weight: 600;
+    padding: 6px 10px; border-radius: 999px;
+  }
+  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; padding: 26px 40px 0; }
+  .cols3 h3 { font-size: 26px; margin-bottom: 8px; }
+  .cols3 p { font-size: 16px; line-height: 1.4; color: #3d4d5e; }
+  .footbar {
+    margin: 18px 40px 0; padding: 12px 16px; border-radius: 12px;
+    background: var(--navy); color: #f4efe6; font-size: 15.5px; line-height: 1.4;
+  }
+
+  /* compare */
+  .cmp { margin-top: 18px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .cmp .row { display: grid; grid-template-columns: 1.15fr 1fr 1.15fr; }
+  .cmp .row div { padding: 11px 16px; font-size: 15.5px; line-height: 1.3; border-bottom: 1px solid var(--line); }
+  .cmp .row.head div { background: var(--navy); color: white; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+  .cmp .row div:nth-child(2) { background: #f7f1e8; color: #5c5348; }
+  .cmp .row.head div:nth-child(2) { background: #24384c; color: #eadcc4; }
+  .cmp .row div:nth-child(3) { background: #e7f3f1; }
+  .cmp .row.head div:nth-child(3) { background: var(--teal); color: white; }
+  .cmp .row:last-child div { border-bottom: 0; }
+
+  .modules { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 22px; }
+  .mod { background: white; border-radius: 16px; padding: 20px; border-top: 4px solid var(--gold); min-height: 250px; }
+  .mod .ix { font-size: 13px; letter-spacing: .14em; font-weight: 700; color: var(--gold2); }
+  .mod h3 { font-size: 28px; margin: 8px 0 8px; }
+  .mod p { font-size: 16px; line-height: 1.4; color: #3e4e5e; }
+  .sentence { margin-top: 18px; font-size: 18px; line-height: 1.45; }
+
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+  .fact { background: rgba(255,255,255,.06); border: 1px solid rgba(198,163,106,.28); border-radius: 12px; padding: 12px 14px; }
+  .panel.cream .fact { background: white; border: 1px solid var(--line); }
+  .fact b { display: block; font-size: 16px; margin-bottom: 3px; }
+  .fact span { font-size: 14px; line-height: 1.35; color: var(--muted); }
+  .panel.dark .fact span { color: rgba(255,255,255,.72); }
+  .note {
+    margin-top: 14px; font-size: 14px; line-height: 1.4; color: #6a5a42;
+    background: #f3e7d2; border-radius: 10px; padding: 10px 12px;
+  }
+  .panel.dark .note { background: rgba(198,163,106,.14); color: #f0e2c8; }
+
+  .roles { display: grid; grid-template-columns: 220px 1fr; gap: 0; margin-top: 16px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .roles .r { display: contents; }
+  .roles .r span, .roles .r b {
+    padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 16px; font-weight: 500;
+  }
+  .roles .r b { background: #f7f3eb; font-weight: 700; }
+  .roles .head span, .roles .head b { background: var(--navy); color: white; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+
+  .flow { display: flex; align-items: stretch; gap: 8px; margin-top: 14px; }
+  .flow .box {
+    background: white; border-radius: 12px; padding: 10px 12px; font-size: 14.5px; font-weight: 700; line-height: 1.3;
+    border: 1px solid var(--line); flex: 1;
+  }
+  .flow .box small { display: block; font-weight: 500; color: var(--muted); margin-top: 3px; }
+  .flow .box.em { background: var(--navy); color: white; border: 0; }
+  .flow .box.em small { color: rgba(255,255,255,.7); }
+  .flow .col { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .arrowtxt { align-self: center; color: var(--gold2); font-size: 22px; }
+
+  .budget { margin-top: 8px; }
+  .bline { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .bline span { color: var(--muted); }
+  .total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding: 14px 16px; background: var(--navy); color: white; border-radius: 12px; }
+  .total b { font-family: Literata, Georgia, serif; font-size: 32px; font-weight: 560; color: var(--gold); }
+
+  .stages { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 20px; }
+  .stage { background: white; border-radius: 16px; padding: 18px 18px 16px; border-top: 5px solid var(--gold); }
+  .stage:nth-child(2) { border-top-color: var(--teal); }
+  .stage:nth-child(3) { border-top-color: var(--navy); }
+  .stage .step { font-size: 12px; letter-spacing: .14em; font-weight: 700; color: var(--gold2); }
+  .stage h3 { font-size: 26px; margin: 6px 0; }
+  .stage .big { font-family: Literata, Georgia, serif; font-size: 34px; }
+  .stage p { margin-top: 8px; color: var(--muted); font-size: 15px; line-height: 1.35; }
+
+  .road { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 26px; position: relative; }
+  .road::before {
+    content: ""; position: absolute; left: 8%; right: 8%; top: 28px; height: 2px; background: var(--gold);
+  }
+  .node { background: white; border-radius: 14px; padding: 16px 14px 14px; position: relative; border: 1px solid var(--line); }
+  .node i {
+    display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--navy); color: var(--gold); font-style: normal; font-weight: 700; font-size: 13px; margin-bottom: 10px;
+  }
+  .node b { display: block; font-size: 16px; }
+  .node span { display: block; margin-top: 6px; color: var(--muted); font-size: 13.5px; line-height: 1.35; }
+  .node.forecast { background: #f7f1e6; }
+
+  .year { display: grid; grid-template-columns: 340px 1fr; height: 100%; }
+  .yside { background: var(--navy); color: white; padding: 48px 36px 72px; display: flex; flex-direction: column; }
+  .yside .yn { font-family: Literata, Georgia, serif; font-size: 120px; line-height: .85; color: var(--gold); }
+  .yside .yr { margin-top: 12px; font-size: 22px; }
+  .yside .tag { margin-top: 18px; align-self: flex-start; border: 1px solid rgba(198,163,106,.6); color: #f0e2c8; border-radius: 999px; padding: 6px 12px; font-size: 14px; font-weight: 600; }
+  .yside .mini { margin-top: auto; font-size: 14.5px; line-height: 1.4; color: rgba(255,255,255,.72); }
+  .ybody { background: var(--cream); padding: 42px 46px 72px; }
+  .ybody h2 { font-size: 38px; line-height: 1.1; margin: 10px 0 14px; }
+  .ybody li { font-size: 17px; }
+  .money {
+    margin-top: 16px; background: white; border-radius: 14px; padding: 14px 16px;
+    border-left: 4px solid var(--teal); font-size: 16.5px; line-height: 1.4;
+  }
+  .badge {
+    display: inline-block; font-family: Manrope, sans-serif; font-size: 12px; letter-spacing: .12em;
+    font-weight: 700; padding: 4px 8px; border-radius: 999px; background: #f3e0c4; color: #6d501c;
+    vertical-align: middle; margin-left: 8px;
+  }
+
+  .ask { position: relative; z-index: 2; height: 100%; display: grid; grid-template-columns: 1.15fr .85fr; color: white; }
+  .ask .left { padding: 64px 56px 80px; }
+  .ask h2 { font-size: 52px; color: white; line-height: 1.05; }
+  .asks { margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .asks div { background: rgba(255,255,255,.08); border: 1px solid rgba(198,163,106,.35); border-radius: 12px; padding: 12px 14px; font-size: 18px; }
+  .asks b { color: var(--gold); margin-right: 8px; }
+  .endphoto { background-size: cover; background-position: center; }
+  .src { margin-top: 16px; font-size: 13px; color: var(--muted); }
+  @media print {
+    html, body { background: #fff; overflow: visible; height: auto; }
+    #deck { position: static; margin: 0; transform: none !important; width: 1600px; height: auto; box-shadow: none; }
+    .slide { display: block !important; position: relative; width: 1600px; height: 900px; break-after: page; page-break-after: always; }
+    .arrow, .chrome, .progress { display: none !important; }
+  }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  .panel.dark .src, .yside .src, .cover-copy .src { color: rgba(255,255,255,.55); }
+</style>
+</head>
+<body>
+<div id="deck">
+  <div class="progress"><div id="bar"></div></div>
+
+  <!-- 1 -->
+  <section class="slide on">
+    <div class="bg" style="background-image:url('assets/cover-hall.jpg')"></div>
+    <div class="veil"></div>
+    <div class="cover-copy">
+      <div class="kicker">Loyiha himoyasi · 28 noyabr 2026</div>
+      <h1>EduVision AI</h1>
+      <p class="lead">Oliy ta'limda davomat, dars sifati va talaba holatini bitta platformada ko'rish. Video kampusdan chiqmaydi.</p>
+      <div class="chips">
+        <span class="chip">Pilot: Jizzax politexnika instituti</span>
+        <span class="chip">9 000 talaba</span>
+        <span class="chip">100 kishilik zal</span>
+      </div>
+      <div class="who">Inkubatsion markaz va MID IT TEAM<br />Enterprise SaaS loyihasi — bitta institut uchun skript emas</div>
+    </div>
+    <div class="chrome"><span>← → slaydlar · F to'liq ekran</span><span class="count"></span></div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide light">
+    <div class="split">
+      <div class="photo" style="background-image:url('assets/problem-journal.jpg')">
+        <div class="cap">Hozir: jurnal, soat va orqa parta. Zal haqiqati tizimga o'zi tushmaydi.</div>
+      </div>
+      <div class="panel cream">
+        <div class="kicker">Muammo</div>
+        <h2>Darsning birinchi daqiqalari hali ham qog'ozda ketadi</h2>
+        <p class="sub">100 kishilik ma'ruza zalida o'qituvchi bir vaqtning o'zida o'qituvchi, nazoratchi va kotib bo'lib qoladi. HEMIS bor, lekin xonadagi fakt unga qo'lda kiritiladi.</p>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Har darsda yo'qlama o'rtacha 7–10 daqiqa oladi. Semestrda bu minglab akademik soat.</span></li>
+          <li><span class="n">02</span><span>Qog'oz jurnal "o'rniga imzo"ni ko'rmaydi. Soxta davomat yopilmaydi.</span></li>
+          <li><span class="n">03</span><span>Orqa qatordagi charchoq va stress psixologga yetib bormaydi.</span></li>
+          <li><span class="n">04</span><span>Sillabus bajarildimi — darsda emas, keyingi hisobotda tekshiriladi.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="chrome"><span>Muammo</span><span class="count"></span></div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Muammo raqamda</div>
+      <h2 style="font-size:46px;margin-top:10px;max-width:1100px">To'rtta yo'qotish. Hammasi bitta dars ichida.</h2>
+      <div class="grid4">
+        <div class="card">
+          <div class="num">7–10 daq</div>
+          <h3>Vaqt</h3>
+          <p>Yo'qlama. O'qituvchi shu daqiqalarda mavzuni boshlay olmaydi. Institut bo'ylab yig'ilsa, butun semestrning o'quv vaqti.</p>
+        </div>
+        <div class="card alert">
+          <div class="num">Soxta</div>
+          <h3>Davomat</h3>
+          <p>Ro'yxatda "bor", xonada yo'q. Qog'oz tizim buni ajrata olmaydi. Loyiha maqsadi — shu teshikni yopish.</p>
+        </div>
+        <div class="card">
+          <div class="num">Ko'rinmas</div>
+          <h3>Talaba holati</h3>
+          <p>Charchoq va uzluksiz stress darsda yuz beradi. Yordam esa odatda talaba o'zi murojaat qilganda boshlanadi.</p>
+        </div>
+        <div class="card">
+          <div class="num">Hisobot</div>
+          <h3>Sillabus</h3>
+          <p>80 daqiqalik ma'ruza o'quv dasturiga qanchalik mos — hozir obyektiv o'lchov yo'q. Faqat qog'ozdagi reja bor.</p>
+        </div>
+      </div>
+      <p class="src">Manba: EduVision AI texnik topshiriq va loyiha pasporti, 28.11.2026. 15–25% o'zlashtirish o'sishi shu hujjatdagi maqsad, o'lchangan natija emas.</p>
+    </div>
+    <div class="chrome"><span>Muammo</span><span class="count"></span></div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide light">
+    <div class="cream-page">
+      <div class="why-top" style="background-image:url('assets/why-still-life.jpg')">
+        <div class="label">
+          <span>Jurnal — vaqt</span>
+          <span>Yashil daftarcha — odam</span>
+          <span>Ochiq daftar — sillabus</span>
+        </div>
+      </div>
+      <div class="cols3">
+        <div>
+          <div class="kicker">Nega kerak</div>
+          <h3>Vaqt darsga qaytsin</h3>
+          <p>Yo'qlama avtomat bo'lsa, o'qituvchi ro'yxat yuritmaydi. 7–10 daqiqa har darsda mavzuga qo'shiladi.</p>
+        </div>
+        <div>
+          <div class="kicker">Nega hozir</div>
+          <h3>Nazorat ko'z bilan emas</h3>
+          <p>9 000 talaba va 80–120 ta xonani qo'lda bir xil sifatda kuzatib bo'lmaydi. Rektoratga jonli, bir xil o'lchov kerak.</p>
+        </div>
+        <div>
+          <div class="kicker">Nega shunday</div>
+          <h3>Yordam kechikmasin</h3>
+          <p>Signal faqat psixolog va tyutorga boradi. Bu tibbiy tashxis emas. O'qituvchi va guruhdosh ko'rmaydi.</p>
+        </div>
+      </div>
+      <div class="footbar">Texnik sabab: 100 ta xonaning 4K videosini internetga chiqarishga 1,5–2 Gbit/s kerak. Oddiy bulutli kamera bu yerda qimmat va xavfli. Hisoblash kampusda qolishi shart.</div>
+    </div>
+    <div class="chrome"><span>Nega kerak</span><span class="count"></span></div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Yechim</div>
+      <h2 style="font-size:42px;margin-top:8px">Xonada ko'radi va eshitadi. Tashqariga faqat natija chiqadi.</h2>
+      <p class="sentence">Kamera va mikrofon kampusda. Yuz matematik vektorga aylanadi, dars matnga o'giriladi, tayyor yo'qlama HEMIS ga, konspekt esa talabaning Telegramiga qaytadi.</p>
+      <div class="cmp">
+        <div class="row head"><div>Savol</div><div>Hozir</div><div>EduVision AI</div></div>
+        <div class="row"><div>Kim darsda?</div><div>Qog'oz, 7–10 daqiqa</div><div>Avtomatik davomat, kechikish ham yoziladi</div></div>
+        <div class="row"><div>Soxta keldim</div><div>Ajratib bo'lmaydi</div><div>Jonli yuz tekshiruvi. Telefon ekrani o'tmaydi</div></div>
+        <div class="row"><div>Video qayerda?</div><div>Agar bulutga ketsa — og'ir va ochiq</div><div>Kampusda qoladi. Chiqadigani ~10 KB shifrlangan JSON</div></div>
+        <div class="row"><div>Sillabus</div><div>Hisobotda, qo'lda</div><div>Dars tugashi bilan moslik foizi</div></div>
+        <div class="row"><div>Kelmagan talaba</div><div>Daftar ochadi</div><div>Qisqa konspekt, atama izohi va 5 ta test</div></div>
+      </div>
+    </div>
+    <div class="chrome"><span>Yechim</span><span class="count"></span></div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Uch modul</div>
+      <h2 style="font-size:42px;margin-top:8px">Bitta dars. Uchta natija.</h2>
+      <div class="modules">
+        <article class="mod">
+          <div class="ix">Modul 1 · Ko'rish</div>
+          <h3>Davomat va diqqat</h3>
+          <p>100 kishilik zal, ikkita 4K kamera. Kim bor, kim kechikdi, o'qituvchi qachon kirdi va qachon chiqdi.</p>
+        </article>
+        <article class="mod">
+          <div class="ix">Modul 2 · Eshitish</div>
+          <h3>Sillabus va konspekt</h3>
+          <p>O'qituvchi ovozi matnga o'giriladi, o'quv dasturi bilan solishtiriladi. Talabaga qisqa konspekt va test keladi.</p>
+        </article>
+        <article class="mod">
+          <div class="ix">Modul 3 · Uzatish</div>
+          <h3>HEMIS va Telegram</h3>
+          <p>Ro'yxat, jadval va sillabus HEMIS dan keladi. Tayyor yo'qlama jurnalga qaytadi. Alohida og'ir ilova shart emas.</p>
+        </article>
+      </div>
+      <p class="src">Bu ishlab turgan mahsulot emas. Bu 28.11.2026 texnik topshiriqidagi yechim va 6 oylik qurish rejasi.</p>
+    </div>
+    <div class="chrome"><span>Yechim</span><span class="count"></span></div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="split reverse">
+      <div class="panel dark">
+        <div class="kicker">Modul 1 · Computer Vision</div>
+        <h2>Butun zal, birinchi qatordan oxirigacha</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Ikki burchakdagi 4K kamera yoki bitta panoramik kamera. Ko'rinmaydigan joy qolmasligi — alohida muhandislik vazifasi.</span></li>
+          <li><span class="n">02</span><span>Yuzni topish: YOLOv8-Face yoki RetinaFace. Kimlik: 512 o'lchamli vektor, InsightFace. Asl rasm saqlanmaydi.</span></li>
+          <li><span class="n">03</span><span>Aldashdan himoya: bosma rasm va telefon ekrani yo'qlamadan o'tmaydi.</span></li>
+          <li><span class="n">04</span><span>O'qituvchining kirgan soniyasi, minbar oldidagi harakati va erta chiqib ketishi yoziladi.</span></li>
+        </ul>
+        <div class="note">Maqsad, kafolat emas: qulay sharoitda aniqlik 90%+, sinov xonasida 92%+ ni ko'zlaymiz. Yorug'lik va gavjumlikda xato pilotda o'lchanadi.</div>
+      </div>
+      <div class="photo" style="background-image:url('assets/vision-classroom.jpg')">
+        <div class="cap">Ikki kamera zonasi. Yuzlar tashqariga rasm bo'lib chiqmaydi.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>Modul 1</span><span class="count"></span></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide light">
+    <div class="split">
+      <div class="photo" style="background-image:url('assets/psychologist-room.jpg')">
+        <div class="cap">Signal yopiq xonada tugaydi: psixolog va mas'ul tyutor.</div>
+      </div>
+      <div class="panel cream">
+        <div class="kicker">Modul 1 · Ehtiyot bilan</div>
+        <h2>Bu tashxis emas. E'tibor signali.</h2>
+        <p class="sub">Har 5 daqiqada holat: diqqat, neytral, charchoq, stress, tushkunlik, g'azab. Model: HSEmotion / EmoNet.</p>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Qizil signal faqat qoida bilan: 3 kun ketma-ket, yoki bir haftada 5+ darsda stress/tushkunlik indeksi 70% dan oshsa.</span></li>
+          <li><span class="n">02</span><span>Ko'radi: institut psixologi va mas'ul tyutor. Ko'rmaydi: o'qituvchi, guruhdosh, umumiy doska.</span></li>
+          <li><span class="n">03</span><span>Yozuv shifrlangan. Status: yangi, ko'rib chiqilmoqda, yopilgan. Izoh psixologniki.</span></li>
+        </ul>
+        <div class="note">3-oy shu modulni psixolog bilan kalibrlash uchun ajratilgan. Aniqlik isbotlanmaguncha signal "xavf" emas, "qarab ko'ring" bo'lib qoladi.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>Psixologik signal</span><span class="count"></span></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide light">
+    <div class="split reverse">
+      <div class="panel cream">
+        <div class="kicker">Modul 2 · Nutq va til modeli</div>
+        <h2>Dars tugaydi. 5 daqiqada konspekt tayyor.</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Petlichka mikrofon faqat jadvaldagi dars vaqtida, shu xonada yonadi. Dars bitishi bilan yozuv to'xtaydi.</span></li>
+          <li><span class="n">02</span><span>O'qituvchi ovozi namunasi ajratiladi. Boshqa odam gapirsa, matnga qo'shilmaydi.</span></li>
+          <li><span class="n">03</span><span>Shovqin tozalanadi, o'zbekcha matn yoziladi. Rus va ingliz atamalari aralash nutq ham hisobga olinadi.</span></li>
+          <li><span class="n">04</span><span>Sillabus bilan solishtirish: masalan, "moslik 92%, 12 daqiqa tashkiliy masalaga ketdi".</span></li>
+        </ul>
+        <div class="note">Talabaga: qisqa konspekt, murakkab atamaning oddiy izohi, 5 ta test. Ayniqsa kelmagan yoki darsda charchagan talabaga. O'zlashtirishni 15–25% ko'tarish — loyiha maqsadi, pilotda o'lchanadi.</div>
+      </div>
+      <div class="photo" style="background-image:url('assets/student-notes.jpg')">
+        <div class="cap">Darsdan keyin talaba bo'sh daftar emas, tayyor tayanch oladi.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>Modul 2</span><span class="count"></span></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Ishonch</div>
+      <h2 style="font-size:42px;margin-top:8px">Har kim faqat o'ziga tegishlisini ko'radi</h2>
+      <p class="sub" style="margin-top:8px;max-width:980px">Kamera qo'yilganda birinchi savol shu. Arxitektura rollarga bo'lingan. Guruhdosh boshqaning holatini ocholmaydi.</p>
+      <div class="roles">
+        <div class="r head"><b>Kim</b><span>Nima uchun ochiq</span></div>
+        <div class="r"><b>Rektorat</b><span>Jonli davomat foizi, faol xonalar, sillabus mosligi, o'qituvchi darsga o'z vaqtida kirishi</span></div>
+        <div class="r"><b>Psixolog va tyutor</b><span>Faqat yopiq signal, dinamika va o'z suhbati yozuvi. Umumiy doskada yo'q</span></div>
+        <div class="r"><b>O'qituvchi</b><span>O'z darsi tahlili: moslik, vaqt, konspekt. Talabaning stress kartasi emas</span></div>
+        <div class="r"><b>Talaba</b><span>O'z davomati, shu dars konspekti va testi. Telegram Mini App ichida</span></div>
+        <div class="r"><b>HEMIS</b><span>Ro'yxat, guruh, jadval, fan, sillabus keladi. Tayyor yo'qlama jurnalga qaytadi</span></div>
+      </div>
+      <p class="src">Bepul qatlam: yo'qlama va qisqa konspekt. Pulli qatlam, keyinroq: chuqur AI-repetitor va shaxsiy test. Asosiy pul — OTM litsenziyasi.</p>
+    </div>
+    <div class="chrome"><span>Kim nima ko'radi</span><span class="count"></span></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide light">
+    <div class="split">
+      <div class="photo" style="background-image:url('assets/edge-server.jpg')">
+        <div class="cap">Hisoblash institut binosida. Ma'ruza videosi shu devordan o'tmaydi.</div>
+      </div>
+      <div class="panel cream" style="padding-top:36px">
+        <div class="kicker">Arxitektura</div>
+        <h2 style="font-size:36px">Video ichkarida. Tashqariga natija.</h2>
+        <div class="flow">
+          <div class="col">
+            <div class="box">4K kamera<small>faqat lokal tarmoq</small></div>
+            <div class="box">Mikrofon<small>faqat dars soati</small></div>
+          </div>
+          <div class="arrowtxt">→</div>
+          <div class="box em">Edge tugun<small>yuz, emotsiya, navbat</small></div>
+          <div class="arrowtxt">→</div>
+          <div class="col">
+            <div class="box">~10 KB JSON<small>davomat, signal</small></div>
+            <div class="box">Siqilgan audio<small>dars tugagach</small></div>
+          </div>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>1,5–2 Gbit/s</b><span>100 ta xona videosini internetga chiqarish narxi. Shuning uchun rad etiladi.</span></div>
+          <div class="fact"><b>15–20 ta 4K oqim</b><span>Bitta GPU uchun stekdagi hisob. 2 kamera bo'lsa, bu taxminan 8–10 zal.</span></div>
+        </div>
+        <div class="note">Ochiq nuqta: byudjet izohida bitta server "15–20 auditoriya" deb yozilgan. Stek esa "15–20 ta 4K kamera" deydi. 30–50 zal uchun bir nechta Edge tugun kerak bo'lishi mumkin. 5 zalik pilot shu sig'imni o'lchab beradi.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>Arxitektura</span><span class="count"></span></div>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Qonun va etika</div>
+      <h2 style="font-size:40px;margin-top:8px">Kamerasiz ham bu loyiha yurmaydi. Chegarasiz ham yurmaydi.</h2>
+      <div class="grid4" style="margin-top:20px">
+        <div class="card">
+          <div class="num">Vektor</div>
+          <h3>Rasm saqlanmaydi</h3>
+          <p>Talabaning yuzi emas, 512 sonli matematik iz saqlanadi. Izdan yuzni qayta chizib bo'lmaydi. Ustun shifrlangan.</p>
+        </div>
+        <div class="card">
+          <div class="num">Soat</div>
+          <h3>Mikrofon o'zi o'chadi</h3>
+          <p>Faqat dars jadvalidagi vaqt, faqat shu auditoriya. Tanaffus, yig'ilish va koridor yozilmaydi.</p>
+        </div>
+        <div class="card">
+          <div class="num">Yopiq</div>
+          <h3>Signal tashxis emas</h3>
+          <p>"Shaxsga doir ma'lumotlar to'g'risida"gi qonun. Psixologik belgi — "qarab ko'ring", tibbiy xulosa emas.</p>
+        </div>
+        <div class="card">
+          <div class="num">Alohida</div>
+          <h3>Har OTM o'z uyasi</h3>
+          <p>Keyin qo'shiladigan universitet o'z subdomeni va ajratilgan bazasiga ega. jizpi.eduvision.uz boshqasinikini ko'rmaydi.</p>
+        </div>
+      </div>
+    </div>
+    <div class="chrome"><span>Huquq</span><span class="count"></span></div>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Pilot byudjeti</div>
+      <h2 style="font-size:40px;margin-top:8px">5 ta katta zal va 1 ta sinov serveri</h2>
+      <div class="split" style="height:auto;grid-template-columns:1.15fr .85fr;gap:28px;margin-top:8px">
+        <div>
+          <div class="budget">
+            <div class="bline"><span>Edge server · RTX 4090 sinfi, 64 GB</span><b>42 mln</b></div>
+            <div class="bline"><span>10 ta 4K kamera · har zalga 2 tadan</span><b>18 mln</b></div>
+            <div class="bline"><span>5 ta simsiz petlichka mikrofon</span><b>9,5 mln</b></div>
+            <div class="bline"><span>PoE tarmoq, kabel, montaj</span><b>4,5 mln</b></div>
+            <div class="bline"><span>Bulut API, domen, SSL · 6 oy</span><b>9 mln</b></div>
+            <div class="bline"><span>Dastur guvohnomasi, ro'yxat boji</span><b>2 mln</b></div>
+          </div>
+          <div class="total"><span>Jami pilot</span><b>85 mln so'm</b></div>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:12px">
+            <h3>O'zini oqlash</h3>
+            <p>Hujjatdagi kutish: qog'oz, qo'shimcha nazorat va texnik xarajat hisobiga institut ichida 1 o'quv yilida qoplanadi.</p>
+          </div>
+          <div class="card" style="margin-bottom:12px">
+            <h3>To'liq obuna potensiali</h3>
+            <p>15–25 ming so'm × 9 000 talaba = yiliga 135–225 mln so'm. Bu pilot yilining tushumi emas, litsenziya modeli.</p>
+          </div>
+          <div class="card">
+            <h3>Nima so'raladi</h3>
+            <p>Bitta 100 kishilik zal, keyin shu 5 zal. Server sig'imi shu yerda o'lchanadi, keyin kengaytma smetasi yoziladi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="chrome"><span>Byudjet</span><span class="count"></span></div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide light">
+    <div class="cream-page pad">
+      <div class="kicker">Bozor</div>
+      <h2 style="font-size:40px;margin-top:8px">Bitta institutdan respublika standartiga</h2>
+      <div class="stages">
+        <article class="stage">
+          <div class="step">1-bosqich · Pilot</div>
+          <h3>JizPI</h3>
+          <div class="big">9 000</div>
+          <p>80–120 ta o'quv xonasi. Tizimni real yuklamada chiniqtirish va case study.</p>
+        </article>
+        <article class="stage">
+          <div class="step">2-bosqich · Viloyat</div>
+          <h3>5 ta OTM</h3>
+          <div class="big">35–40 ming</div>
+          <p>350–450 xona. Hokimlik va rektorlar bilan birinchi barqaror shartnomalar.</p>
+        </article>
+        <article class="stage">
+          <div class="step">3-bosqich · Respublika</div>
+          <h3>200+ OTM</h3>
+          <div class="big">1,3 mln+</div>
+          <p>12 000+ xona. Vazirlik darajasida standart va Markaziy Osiyoga yo'l.</p>
+        </article>
+      </div>
+      <div class="footbar">Pul modeli: talaba boshiga yiliga 15–25 ming so'm, yoki OTM uchun yillik litsenziya (hujjatdagi yo'naltiruvchi raqam ~150 mln so'm) + bir martalik o'rnatish. 20 ta OTM × 150 mln = 3 mlrd so'm/yil. Marja ~75% — bu texnik topshiriqdagi taxmin.</div>
+    </div>
+    <div class="chrome"><span>Bozor</span><span class="count"></span></div>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide">
+    <div class="bg" style="background-image:url('assets/horizon-campus.jpg')"></div>
+    <div class="veil bottom"></div>
+    <div class="cream-page" style="background:transparent;position:relative;z-index:2;height:auto;margin-top:250px">
+      <div style="margin:0 40px;background:rgba(244,239,230,.95);border-radius:18px;padding:22px 26px 20px">
+        <div class="kicker">1–5 yil</div>
+        <h2 style="font-size:34px;margin-top:6px">Yo'l bir zaldan boshlanadi. Raqamlar shartnoma emas.</h2>
+        <div class="road">
+          <div class="node"><i>1</i><b>JizPI</b><span>Pilot, guvohnoma, 5 tadan 30–50 zalga</span></div>
+          <div class="node"><i>2</i><b>Viloyat</b><span>5 OTM. 700 mln – 1 mlrd so'm/yil</span></div>
+          <div class="node"><i>3</i><b>20 ta OTM</b><span>Hujjatdagi hisob: 3 mlrd so'm/yil</span></div>
+          <div class="node forecast"><i>4</i><b>50–80 OTM</b><span>Prognoz. Milliy tavsiya</span></div>
+          <div class="node forecast"><i>5</i><b>Markaziy Osiyo</b><span>Prognoz. 2–3 ta xorijiy pilot</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="chrome"><span>Besh yillik xarita</span><span class="count"></span></div>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide">
+    <div class="year">
+      <aside class="yside">
+        <div class="kicker">Istiqbol</div>
+        <div class="yn">01</div>
+        <div class="yr">2026–2027</div>
+        <div class="tag">Pilot · Jizzax politexnika</div>
+        <p class="mini">Bu yil sotuv yili emas. Ishlaydigan tizim, o'lchov va himoya qilinadigan case study yili.</p>
+      </aside>
+      <div class="ybody">
+        <div class="kicker">1-yil</div>
+        <h2>Bir zalda isbot, keyin institut ichida kengayish</h2>
+        <ul class="clean">
+          <li><span class="n">1–2</span><span>100 kishilik zal, 2 kamera, mikrofon, GPU, HEMIS test. MVP: davomat, o'qituvchi kirib-chiqishi, bitta ma'ruzadan konspekt.</span></li>
+          <li><span class="n">3</span><span>Bir oy real darslar. Psixolog bilan signalni tekshirish. Xato shu yerda tushadi.</span></li>
+          <li><span class="n">4</span><span>Asosiy ma'ruza zallari, mo'ljal 30–50 ta. Intellektual mulk guvohnomasi.</span></li>
+          <li><span class="n">5–6</span><span>Raqamli hisobot. Viloyatdagi 4 ta OTM rektori bilan uchrashuv. Vazirlik raqamlashtirish markaziga taqdimot.</span></li>
+        </ul>
+        <div class="money"><b>Pul.</b> Pilot smeta 85 mln so'm. Institut ichida 1 o'quv yilida o'zini oqlashi — hujjatdagi kutish. To'liq litsenziya potensiali 135–225 mln so'm/yil, lekin bu yilning kassasi emas.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>1-yil</span><span class="count"></span></div>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <div class="year">
+      <aside class="yside">
+        <div class="kicker">Istiqbol</div>
+        <div class="yn">02</div>
+        <div class="yr">2027–2028</div>
+        <div class="tag">Jizzax viloyati · 5 OTM</div>
+        <p class="mini">35–40 ming talaba. 350–450 o'quv xonasi. Birinchi barqaror obuna.</p>
+      </aside>
+      <div class="ybody">
+        <div class="kicker">2-yil</div>
+        <h2>Viloyat — birinchi haqiqiy daromad</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>JizPI case study asosida qolgan 4 ta OTM ga B2G shartnoma. Har birining o'z subdomeni va ajratilgan bazasi.</span></li>
+          <li><span class="n">02</span><span>O'rnatish haqi alohida: kamera, Edge tugun, mikrofon, HEMIS bog'lanishi.</span></li>
+          <li><span class="n">03</span><span>Qo'llab-quvvatlash va o'qituvchi yo'riqnomasi mahsulotning o'zi kabi muhim bo'ladi.</span></li>
+        </ul>
+        <div class="money"><b>Hujjatdagi hisob.</b> Qolgan 4 ta OTM × taxminan 150 mln so'm = 600 mln so'm/yil. Talaba boshiga model bilan 5 ta OTM: 700 mln – 1 mlrd so'm/yil. Ikkala formula ham topshiriqda bor. Shartnoma narxi muzokarada aniqlanadi.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>2-yil</span><span class="count"></span></div>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide">
+    <div class="year">
+      <aside class="yside">
+        <div class="kicker">Istiqbol</div>
+        <div class="yn">03</div>
+        <div class="yr">2028–2029</div>
+        <div class="tag">Respublika · birinchi to'lqin</div>
+        <p class="mini">Maqsad — vazirlik raqamlashtirish markazida takrorlanadigan standart bo'lish.</p>
+      </aside>
+      <div class="ybody">
+        <div class="kicker">3-yil</div>
+        <h2>Yigirmata universitet. Platforma, loyiha emas.</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Multi-tenant ishlab turadi: yangi OTM yangi kod emas, yangi tenant, o'z HEMIS kaliti va o'z xodimlari.</span></li>
+          <li><span class="n">02</span><span>Mahsulot uch qatlamda sotiladi: o'rnatish, yillik litsenziya, talaba uchun ixtiyoriy chuqur repetitor.</span></li>
+          <li><span class="n">03</span><span>Jamoa viloyatlarga chiqadi. Sifat nazorati va psixolog-bog'lovchi rol shu yerda to'liq shtat bo'ladi.</span></li>
+        </ul>
+        <div class="money"><b>Hujjatdagi hisob.</b> 20 ta OTM × ~150 mln = <b>3 mlrd so'm/yil</b>. Sof foyda marjasi taxminan 75% — texnik topshiriqdagi model, buxgalteriya fakti emas.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>3-yil</span><span class="count"></span></div>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide">
+    <div class="year">
+      <aside class="yside">
+        <div class="kicker">Istiqbol</div>
+        <div class="yn">04</div>
+        <div class="yr">2029–2030</div>
+        <div class="tag">Prognoz · milliy qatlam</div>
+        <p class="mini">4 va 5-yil shartnoma rejasi emas. Topshiriqdagi narxdan qurilgan ssenariy.</p>
+      </aside>
+      <div class="ybody">
+        <div class="kicker">4-yil <span class="badge">PROGNOZ</span></div>
+        <h2>Tavsiya etilgan standart, keyin texnikumlar</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>Topshiriqning 3-bosqichi 200+ OTM va 12 000+ xonani ko'radi. To'rtinchi yilga realroq qadam: 50–80 ta OTM va birinchi texnikumlar.</span></li>
+          <li><span class="n">02</span><span>Vazirlik tavsiyasi bo'lsa, sotuv har bir rektor bilan emas, ramka shartnoma bilan ketadi.</span></li>
+          <li><span class="n">03</span><span>Edge tugunlar soni shu yerda asosiy xarajat. Video har kampusda qolishi — kengayishning sharti.</span></li>
+        </ul>
+        <div class="money"><b>Hisob, va'da emas.</b> ~150 mln × 50 OTM = 7,5 mlrd so'm/yil. × 80 OTM = 12 mlrd. Bu faqat litsenziya formulasi. Ulush bozordan olinishi alohida ish.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>4-yil</span><span class="count"></span></div>
+  </section>
+
+  <!-- 20 -->
+  <section class="slide">
+    <div class="year">
+      <aside class="yside">
+        <div class="kicker">Istiqbol</div>
+        <div class="yn">05</div>
+        <div class="yr">2030–2031</div>
+        <div class="tag">Prognoz · Markaziy Osiyo</div>
+        <p class="mini">Eksport argumenti: ma'lumot o'z kampusidan chiqmaydi. Bu boshqa mamlakat uchun ham tushunarli.</p>
+      </aside>
+      <div class="ybody">
+        <div class="kicker">5-yil <span class="badge">PROGNOZ</span></div>
+        <h2>Milliy qatlam va ikki-uchta xorijiy pilot</h2>
+        <ul class="clean">
+          <li><span class="n">01</span><span>O'zbekistonda keng qamrov: davlat va xususiy OTM, texnikum. Maqsad — ta'lim sifati infratuzilmasi, alohida gadjet emas.</span></li>
+          <li><span class="n">02</span><span>Qozog'iston, Qirg'iziston yoki Tojikistonda 2–3 ta universitet piloti. O'zbek tili modeli — qo'shni bozordagi farq.</span></li>
+          <li><span class="n">03</span><span>To'liq bozor, 100% qamrov nazariyasi: 1,3 mln talaba × 15–25 ming so'm = 19,5–32,5 mlrd so'm/yil. Bu tushum emas. Bu bozor shipi.</span></li>
+        </ul>
+        <div class="money"><b>Beshinchi yilning muvaffaqiyati</b> — shu shipga yetish emas. Muvaffaqiyat: O'zbekistonda takrorlanadigan joriy etish va chet elda video tashqariga chiqmaydigan ishlaydigan pilot.</div>
+      </div>
+    </div>
+    <div class="chrome"><span>5-yil</span><span class="count"></span></div>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <div class="bg" style="background-image:url('assets/horizon-campus.jpg')"></div>
+    <div class="veil"></div>
+    <div class="ask">
+      <div class="left">
+        <div class="kicker">So'rov</div>
+        <h2>Olti oy.<br />Bitta zal.<br />Keyin raqam.</h2>
+        <div class="asks">
+          <div><b>01</b> JizPIda 100 kishilik bitta ma'ruza zali</div>
+          <div><b>02</b> Pilot byudjet: 85 mln so'm, 5 zalgacha</div>
+          <div><b>03</b> Natija: ishlaydigan tizim, aniqlik o'lchovi, guvohnoma, viloyatga taqdimot</div>
+        </div>
+        <p style="margin-top:18px;font-size:15px;color:rgba(255,255,255,.75);max-width:640px">Jamoa hozir 3–4 kishi bilan boshlanadi: ko'rish va Edge, nutq va backend, interfeys, loyiha rahbari. To'liq shtat — 7 rol — kengayganda ochiladi.</p>
+      </div>
+      <div></div>
+    </div>
+    <div class="chrome"><span>JizPI Inkubatsion markaz · MID IT TEAM</span><span class="count"></span></div>
+  </section>
+
+<button class="arrow" id="prev" aria-label="Oldingi slayd">‹</button>
+<button class="arrow" id="next" aria-label="Keyingi slayd">›</button>
+</div>
+
+<script>
+  const slides = [...document.querySelectorAll(".slide")];
+  let i = 0;
+  const bar = document.getElementById("bar");
+  const deck = document.getElementById("deck");
+
+  function fit() {
+    const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900);
+    deck.style.transform = "scale(" + s + ")";
+  }
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle("on", k === i));
+    bar.style.width = ((i + 1) / slides.length * 100) + "%";
+    document.querySelectorAll(".count").forEach((el) => {
+      el.textContent = String(i + 1).padStart(2, "0") + "  /  " + String(slides.length).padStart(2, "0");
+    });
+  }
+  function next() { show(i + 1); }
+  function prev() { show(i - 1); }
+  document.getElementById("next").onclick = next;
+  document.getElementById("prev").onclick = prev;
+  document.addEventListener("keydown", (e) => {
+    if (["ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); next(); }
+    if (["ArrowLeft", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); prev(); }
+    if (e.key === "Home") show(0);
+    if (e.key === "End") show(slides.length - 1);
+    if (e.key === "f" || e.key === "F") {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+  });
+  let tx = 0;
+  document.addEventListener("touchstart", (e) => { tx = e.changedTouches[0].clientX; }, { passive: true });
+  document.addEventListener("touchend", (e) => {
+    const dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 50) dx < 0 ? next() : prev();
+  }, { passive: true });
+  window.addEventListener("resize", fit);
+  fit();
+  show(0);
+</script>
+</body>
+</html>

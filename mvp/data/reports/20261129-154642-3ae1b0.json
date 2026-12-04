@@ -1,0 +1,138 @@
+{
+  "session_id": "20261129-154642-3ae1b0",
+  "start_time": "2026-11-29T15:46:42+05:00",
+  "end_time": "2026-11-29T15:47:00+05:00",
+  "duration_sec": 17.7,
+  "duration_min": 0.29,
+  "presence": {
+    "present_sec": 17.7,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 0,
+    "gaps": []
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 84,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "focused": {
+          "count": 84,
+          "percent": 100.0,
+          "label_uz": "diqqatli/faol"
+        }
+      },
+      "dominant_mood": "focused",
+      "dominant_mood_uz": "diqqatli/faol",
+      "inner_state": "diqqat / ochiq ishtirok",
+      "body_language_top": [
+        {
+          "cue": "seated_distance_ok",
+          "label_uz": "o'tirish masofasi normal",
+          "count": 84
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 83
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 83
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 60
+        },
+        {
+          "cue": "mouth_active",
+          "label_uz": "og'iz faol (gapirish/ifoda)",
+          "count": 58
+        },
+        {
+          "cue": "head_neutral",
+          "label_uz": "bosh odatiy holatda",
+          "count": 45
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 5
+        },
+        {
+          "cue": "head_up",
+          "label_uz": "bosh yuqoriga",
+          "count": 1
+        }
+      ],
+      "left_count": 0,
+      "gaps": [],
+      "summary": "Ibrohim: asosiy kayfiyat — diqqatli/faol. Ichki holat: diqqat / ochiq ishtirok. Kuzatilgan kadrlar: 84. Kadrdan chiqish: 0 marta.",
+      "advice": "Diqqat yaxshi — shu ritmni saqlang.",
+      "approx_present_sec": 17.7,
+      "present_percent_of_session": 100.0
+    }
+  ],
+  "people_count": 1,
+  "mood_share": {
+    "focused": {
+      "count": 84,
+      "percent": 100.0,
+      "approx_seconds": 17.7,
+      "label_uz": "diqqatli/faol"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "seated_distance_ok",
+      "label_uz": "o'tirish masofasi normal",
+      "count": 84
+    },
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 83
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 83
+    },
+    {
+      "cue": "face_asymmetry",
+      "label_uz": "yuz asimmetriyasi",
+      "count": 60
+    },
+    {
+      "cue": "mouth_active",
+      "label_uz": "og'iz faol (gapirish/ifoda)",
+      "count": 58
+    },
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 45
+    },
+    {
+      "cue": "brow_darker",
+      "label_uz": "qosh zonasi qorong'u",
+      "count": 5
+    },
+    {
+      "cue": "head_up",
+      "label_uz": "bosh yuqoriga",
+      "count": 1
+    }
+  ],
+  "speech": {
+    "utterance_count": 0,
+    "topics": [],
+    "utterances": []
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim. Umumiy asosiy kayfiyat: diqqatli/faol. Nutq qayd etilmadi yoki STT o'chirilgan.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}

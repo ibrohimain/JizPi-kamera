@@ -1,0 +1,92 @@
+{
+  "session_id": "20261129-152058-a92b70",
+  "start_time": "2026-11-29T15:20:58+05:00",
+  "end_time": "2026-11-29T15:20:58+05:00",
+  "duration_sec": 0.0,
+  "duration_min": 0.0,
+  "presence": {
+    "present_sec": 0.0,
+    "absent_sec": 0.0,
+    "present_percent": 66.7,
+    "left_count": 1,
+    "gaps": [
+      {
+        "left_at": "2026-11-29T15:20:58+05:00",
+        "returned_at": "2026-11-29T15:20:58+05:00",
+        "duration_sec": 0.6
+      }
+    ]
+  },
+  "mood_share": {
+    "focused": {
+      "count": 1,
+      "percent": 50.0,
+      "approx_seconds": 0.0,
+      "label_uz": "diqqatli/faol"
+    },
+    "fatigued": {
+      "count": 1,
+      "percent": 50.0,
+      "approx_seconds": 0.0,
+      "label_uz": "charchagan/loqayd"
+    }
+  },
+  "mood_timeline": {
+    "boshida": "ma'lumot yo'q",
+    "o'rtasida": "ma'lumot yo'q",
+    "oxirida": "ma'lumot yo'q"
+  },
+  "body_language_top": [
+    {
+      "cue": "head_neutral",
+      "label_uz": "bosh odatiy holatda",
+      "count": 1
+    },
+    {
+      "cue": "eyes_open",
+      "label_uz": "ko'zlar ochiq",
+      "count": 1
+    },
+    {
+      "cue": "head_down",
+      "label_uz": "bosh pastga (charchoq/salbiy proxy)",
+      "count": 1
+    }
+  ],
+  "speech": {
+    "utterance_count": 1,
+    "topics": [
+      {
+        "label": "texnologiya_ai",
+        "count": 1
+      }
+    ],
+    "utterances": [
+      {
+        "session_id": "20261129-152058-a92b70",
+        "started_at": "2026-11-29T15:20:58+05:00",
+        "ended_at": "2026-11-29T15:20:58+05:00",
+        "text": "AI kamera MVP",
+        "topic": {
+          "label": "texnologiya_ai",
+          "confidence": 0.5,
+          "keywords": [
+            "intellekt",
+            "kamera",
+            "vision"
+          ],
+          "summary": "Mavzu: texnologiya ai. Kalit so'zlar: intellekt, kamera, vision. Asosiy gap: «Bugun darsda suniy intellekt va kamera vision loyiha MVP sini muhokama qildik»",
+          "scores": {
+            "ta'lim_dars": 1.0,
+            "texnologiya_ai": 3.0,
+            "loyiha_biznes": 2.0,
+            "psixologiya_kayfiyat": 0.0,
+            "tashkiliy": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "summary": "Sessiya davomida kadrda bo'lish taxminan 67%. Asosiy kayfiyat: diqqatli/faol. Kadrdan chiqishlar: 1 marta. Gapirishlar: 1 ta. Asosiy mavzu: texnologiya_ai.",
+  "advice": "Kadrda kam qoldingiz — tanaffuslar ko'p yoki kamera burchagini tekshiring. Charchoq belgilari bor — qisqa tanaffus va holatni to'g'rilash tavsiya etiladi. Diqqat yaxshi saqlangan — shu ritmni davom ettiring. Nutq tahlili bo'yicha asosiy tezislarni hisobotdagi utterances bo'limidan ko'ring."
+}

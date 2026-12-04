@@ -1,0 +1,488 @@
+{
+  "session_id": "20261129-163222-8304ef",
+  "start_time": "2026-11-29T16:32:22+05:00",
+  "end_time": "2026-11-29T16:34:47+05:00",
+  "duration_sec": 144.4,
+  "duration_min": 2.41,
+  "presence": {
+    "present_sec": 144.4,
+    "absent_sec": 0.0,
+    "present_percent": 100.0,
+    "left_count": 5,
+    "gaps": [
+      {
+        "person_id": "Ibrohim",
+        "left_at": "2026-11-29T16:32:27+05:00",
+        "returned_at": "2026-11-29T16:32:30+05:00",
+        "duration_sec": 3.8
+      },
+      {
+        "person_id": "Noma'lum-2",
+        "left_at": "2026-11-29T16:32:28+05:00",
+        "returned_at": "2026-11-29T16:32:31+05:00",
+        "duration_sec": 3.6
+      },
+      {
+        "person_id": "Noma'lum-1",
+        "left_at": "2026-11-29T16:32:30+05:00",
+        "returned_at": null,
+        "duration_sec": 137.2
+      },
+      {
+        "person_id": "Noma'lum-2",
+        "left_at": "2026-11-29T16:32:31+05:00",
+        "returned_at": null,
+        "duration_sec": 136.2
+      },
+      {
+        "person_id": "Noma'lum-3",
+        "left_at": "2026-11-29T16:34:15+05:00",
+        "returned_at": null,
+        "duration_sec": 32.2
+      }
+    ]
+  },
+  "people": [
+    {
+      "person_id": "Ibrohim",
+      "display_name": "Ibrohim",
+      "frames_seen": 694,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "happy": {
+          "count": 364,
+          "percent": 52.4,
+          "label_uz": "xursand/mamnun"
+        },
+        "disgust": {
+          "count": 288,
+          "percent": 41.5,
+          "label_uz": "jirkangan"
+        },
+        "angry": {
+          "count": 40,
+          "percent": 5.8,
+          "label_uz": "jahldor/norozi"
+        },
+        "fatigued": {
+          "count": 2,
+          "percent": 0.3,
+          "label_uz": "charchagan/loqayd"
+        }
+      },
+      "dominant_mood": "happy",
+      "dominant_mood_uz": "xursand/mamnun",
+      "inner_state": "xursand / mamnun — qiziqish yoki ijobiy reaksiya",
+      "body_language_top": [
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 688
+        },
+        {
+          "cue": "happy_cluster",
+          "label_uz": "xursand klasteri",
+          "count": 595
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 577
+        },
+        {
+          "cue": "anger_cluster",
+          "label_uz": "jahl klasteri",
+          "count": 325
+        },
+        {
+          "cue": "lower_lids_tense",
+          "label_uz": "pastki qovoq zo'riqishi",
+          "count": 268
+        },
+        {
+          "cue": "nose_wrinkle",
+          "label_uz": "burun ajinlari (jirkanish)",
+          "count": 267
+        },
+        {
+          "cue": "brows_drawn",
+          "label_uz": "qoshlar tortilgan (jahl proxy)",
+          "count": 149
+        },
+        {
+          "cue": "upper_lip_raised",
+          "label_uz": "tepa lab ko'tarilgan",
+          "count": 129
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Ibrohim",
+          "left_at": "2026-11-29T16:32:27+05:00",
+          "returned_at": "2026-11-29T16:32:30+05:00",
+          "duration_sec": 3.8
+        }
+      ],
+      "summary": "Ibrohim: asosiy kayfiyat — xursand/mamnun. Ichki holat: xursand / mamnun — qiziqish yoki ijobiy reaksiya. Kuzatilgan kadrlar: 694. Kadrdan chiqish: 1 marta.",
+      "advice": "Umumiy holat barqaror ko'rinadi.",
+      "approx_present_sec": 140.9,
+      "present_percent_of_session": 97.6
+    },
+    {
+      "person_id": "Noma'lum-1",
+      "display_name": "Noma'lum-1",
+      "frames_seen": 17,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "fatigued": {
+          "count": 11,
+          "percent": 64.7,
+          "label_uz": "charchagan/loqayd"
+        },
+        "focused": {
+          "count": 4,
+          "percent": 23.5,
+          "label_uz": "diqqatli/ishchi"
+        },
+        "angry": {
+          "count": 2,
+          "percent": 11.8,
+          "label_uz": "jahldor/norozi"
+        }
+      },
+      "dominant_mood": "fatigued",
+      "dominant_mood_uz": "charchagan/loqayd",
+      "inner_state": "charchagan / loqayd — qovoq og'ir, nigoh tarqoq",
+      "body_language_top": [
+        {
+          "cue": "upper_lip_raised",
+          "label_uz": "tepa lab ko'tarilgan",
+          "count": 16
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 16
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 12
+        },
+        {
+          "cue": "head_tilt_side",
+          "label_uz": "bosh yonbosh (baholash/noaniqlik)",
+          "count": 8
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 6
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 5
+        },
+        {
+          "cue": "lips_compressed",
+          "label_uz": "lablar siqilgan (o'zini tutish)",
+          "count": 4
+        },
+        {
+          "cue": "brows_drawn",
+          "label_uz": "qoshlar tortilgan (jahl proxy)",
+          "count": 4
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-1",
+          "left_at": "2026-11-29T16:32:30+05:00",
+          "returned_at": null,
+          "duration_sec": 137.2
+        }
+      ],
+      "summary": "Noma'lum-1: asosiy kayfiyat — charchagan/loqayd. Ichki holat: charchagan / loqayd — qovoq og'ir, nigoh tarqoq. Kuzatilgan kadrlar: 17. Kadrdan chiqish: 1 marta.",
+      "advice": "Charchoq — qisqa tanaffus tavsiya etiladi.",
+      "approx_present_sec": 3.5,
+      "present_percent_of_session": 2.4
+    },
+    {
+      "person_id": "Noma'lum-2",
+      "display_name": "Noma'lum-2",
+      "frames_seen": 2,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "sad": {
+          "count": 2,
+          "percent": 100.0,
+          "label_uz": "xafa/tushkun"
+        }
+      },
+      "dominant_mood": "sad",
+      "dominant_mood_uz": "xafa/tushkun",
+      "inner_state": "xafa / tushkun — charchoq yoki kayfiyat tushishi",
+      "body_language_top": [
+        {
+          "cue": "lips_compressed",
+          "label_uz": "lablar siqilgan (o'zini tutish)",
+          "count": 2
+        },
+        {
+          "cue": "face_asymmetry",
+          "label_uz": "yuz asimmetriyasi",
+          "count": 1
+        },
+        {
+          "cue": "mouth_corners_down",
+          "label_uz": "og'iz burchaklari past (qayg'u)",
+          "count": 1
+        },
+        {
+          "cue": "eyes_not_visible",
+          "label_uz": "ko'zlar ko'rinmayapti",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        },
+        {
+          "cue": "head_down",
+          "label_uz": "bosh pastga (charchoq/salbiy proxy)",
+          "count": 1
+        },
+        {
+          "cue": "far_from_camera",
+          "label_uz": "kameradan uzoq",
+          "count": 1
+        },
+        {
+          "cue": "eyes_open",
+          "label_uz": "ko'zlar ochiq",
+          "count": 1
+        }
+      ],
+      "left_count": 2,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-2",
+          "left_at": "2026-11-29T16:32:28+05:00",
+          "returned_at": "2026-11-29T16:32:31+05:00",
+          "duration_sec": 3.6
+        },
+        {
+          "person_id": "Noma'lum-2",
+          "left_at": "2026-11-29T16:32:31+05:00",
+          "returned_at": null,
+          "duration_sec": 136.2
+        }
+      ],
+      "summary": "Noma'lum-2: asosiy kayfiyat — xafa/tushkun. Ichki holat: xafa / tushkun — charchoq yoki kayfiyat tushishi. Kuzatilgan kadrlar: 2. Kadrdan chiqish: 2 marta.",
+      "advice": "Qayg'u/xafa belgilari — yumshoq muloqot, bosimni kamaytirish.",
+      "approx_present_sec": 0.4,
+      "present_percent_of_session": 0.3
+    },
+    {
+      "person_id": "Noma'lum-3",
+      "display_name": "Noma'lum-3",
+      "frames_seen": 1,
+      "present_percent_of_own_frames": 100.0,
+      "mood_share": {
+        "sad": {
+          "count": 1,
+          "percent": 100.0,
+          "label_uz": "xafa/tushkun"
+        }
+      },
+      "dominant_mood": "sad",
+      "dominant_mood_uz": "xafa/tushkun",
+      "inner_state": "xafa / tushkun — charchoq yoki kayfiyat tushishi",
+      "body_language_top": [
+        {
+          "cue": "teeth_visible_proxy",
+          "label_uz": "tishlar ko'rinishi",
+          "count": 1
+        },
+        {
+          "cue": "crow_feet",
+          "label_uz": "ko'z atrofida ajin",
+          "count": 1
+        },
+        {
+          "cue": "face_tension_proxy",
+          "label_uz": "yuzda zo'riqish belgisi",
+          "count": 1
+        },
+        {
+          "cue": "brow_darker",
+          "label_uz": "qosh zonasi qorong'u",
+          "count": 1
+        },
+        {
+          "cue": "happy_cluster",
+          "label_uz": "xursand klasteri",
+          "count": 1
+        }
+      ],
+      "left_count": 1,
+      "gaps": [
+        {
+          "person_id": "Noma'lum-3",
+          "left_at": "2026-11-29T16:34:15+05:00",
+          "returned_at": null,
+          "duration_sec": 32.2
+        }
+      ],
+      "summary": "Noma'lum-3: asosiy kayfiyat — xafa/tushkun. Ichki holat: xafa / tushkun — charchoq yoki kayfiyat tushishi. Kuzatilgan kadrlar: 1. Kadrdan chiqish: 1 marta.",
+      "advice": "Qayg'u/xafa belgilari — yumshoq muloqot, bosimni kamaytirish.",
+      "approx_present_sec": 0.2,
+      "present_percent_of_session": 0.1
+    }
+  ],
+  "people_count": 4,
+  "mood_share": {
+    "happy": {
+      "count": 364,
+      "percent": 51.0,
+      "approx_seconds": 73.6,
+      "label_uz": "xursand/mamnun"
+    },
+    "disgust": {
+      "count": 288,
+      "percent": 40.3,
+      "approx_seconds": 58.2,
+      "label_uz": "jirkangan"
+    },
+    "angry": {
+      "count": 42,
+      "percent": 5.9,
+      "approx_seconds": 8.5,
+      "label_uz": "jahldor/norozi"
+    },
+    "fatigued": {
+      "count": 13,
+      "percent": 1.8,
+      "approx_seconds": 2.6,
+      "label_uz": "charchagan/loqayd"
+    },
+    "focused": {
+      "count": 4,
+      "percent": 0.6,
+      "approx_seconds": 0.8,
+      "label_uz": "diqqatli/ishchi"
+    },
+    "sad": {
+      "count": 3,
+      "percent": 0.4,
+      "approx_seconds": 0.6,
+      "label_uz": "xafa/tushkun"
+    }
+  },
+  "body_language_top": [
+    {
+      "cue": "face_tension_proxy",
+      "label_uz": "yuzda zo'riqish belgisi",
+      "count": 688
+    },
+    {
+      "cue": "happy_cluster",
+      "label_uz": "xursand klasteri",
+      "count": 595
+    },
+    {
+      "cue": "brow_darker",
+      "label_uz": "qosh zonasi qorong'u",
+      "count": 577
+    },
+    {
+      "cue": "anger_cluster",
+      "label_uz": "jahl klasteri",
+      "count": 325
+    },
+    {
+      "cue": "lower_lids_tense",
+      "label_uz": "pastki qovoq zo'riqishi",
+      "count": 268
+    },
+    {
+      "cue": "nose_wrinkle",
+      "label_uz": "burun ajinlari (jirkanish)",
+      "count": 267
+    },
+    {
+      "cue": "brows_drawn",
+      "label_uz": "qoshlar tortilgan (jahl proxy)",
+      "count": 149
+    },
+    {
+      "cue": "upper_lip_raised",
+      "label_uz": "tepa lab ko'tarilgan",
+      "count": 129
+    }
+  ],
+  "speech": {
+    "utterance_count": 2,
+    "topics": [
+      {
+        "label": "general",
+        "count": 2
+      }
+    ],
+    "utterances": [
+      {
+        "session_id": "20261129-163222-8304ef",
+        "started_at": "2026-11-29T16:32:24+05:00",
+        "ended_at": "2026-11-29T16:33:09+05:00",
+        "text": "demoqchi tushdi deb o'ylagan yordam olishga shamol yaqiniga bo'lmaguncha kirmas",
+        "topic": {
+          "label": "general",
+          "confidence": 0.3,
+          "keywords": [
+            "demoqchi",
+            "tushdi",
+            "deb",
+            "o'ylagan",
+            "yordam"
+          ],
+          "summary": "Umumiy suhbat. Qisqa matn: «demoqchi tushdi deb o'ylagan yordam olishga shamol yaqiniga bo'lmaguncha kirmas»",
+          "scores": {
+            "ta'lim_dars": 0.0,
+            "texnologiya_ai": 0.0,
+            "loyiha_biznes": 0.0,
+            "psixologiya_kayfiyat": 0.0,
+            "tashkiliy": 0.0
+          }
+        }
+      },
+      {
+        "session_id": "20261129-163222-8304ef",
+        "started_at": "2026-11-29T16:33:14+05:00",
+        "ended_at": "2026-11-29T16:33:59+05:00",
+        "text": "yonib ketyapti",
+        "topic": {
+          "label": "general",
+          "confidence": 0.3,
+          "keywords": [
+            "yonib",
+            "ketyapti"
+          ],
+          "summary": "Umumiy suhbat. Qisqa matn: «yonib ketyapti»",
+          "scores": {
+            "ta'lim_dars": 0.0,
+            "texnologiya_ai": 0.0,
+            "loyiha_biznes": 0.0,
+            "psixologiya_kayfiyat": 0.0,
+            "tashkiliy": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "summary": "Sessiya: kadrda ~100%. Markazda kuzatilgan shaxslar: Ibrohim, Noma'lum-1, Noma'lum-2, Noma'lum-3. Umumiy asosiy kayfiyat: xursand/mamnun. Gapirishlar: 2. Mavzu: general.",
+  "advice": "Har bir shaxs uchun alohida bo'limga qarang. Bu tibbiy tashxis emas — Pease proxy klasterlari."
+}
