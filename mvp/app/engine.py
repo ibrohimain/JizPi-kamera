@@ -48,6 +48,7 @@ class SessionEngine:
             device_index=int(cam.get("device_index", 0)),
             width=int(cam.get("width", 1280)),
             height=int(cam.get("height", 720)),
+            source=cam.get("source"),
         )
         self.analyzer = PresenceMoodAnalyzer(
             mood_window=int(sess.get("mood_window_size", 8)),

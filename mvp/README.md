@@ -30,12 +30,29 @@ app/reporter            shaxs-bo'yicha hisobot
 
 ## Ishga tushirish
 
+### Desktop (Tkinter)
+
 ```powershell
-cd "c:\Users\user 3\Desktop\Kamera AI vision\mvp"
+cd mvp
 python -m pip install -r requirements.txt
 python scripts\download_vosk_model.py
 python main.py
 ```
+
+### Web ilova
+
+```powershell
+cd mvp
+python -m pip install -r requirements.txt
+python run_web.py
+```
+
+Brauzer: `http://127.0.0.1:8045`
+
+`config.yaml` → `camera.source`:
+- `demo` — server/demo rejimi
+- `0` — USB kamera
+- `rtsp://...` — IP kamera
 
 1. **Start** — kamera + mikrofon  
 2. Markaz zonasiga o‘tiring (previewdagi kulrang ramka)  

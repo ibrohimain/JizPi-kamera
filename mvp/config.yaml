@@ -9,13 +9,15 @@ session:
 
 camera:
   device_index: 0             # USB mini-kamera indeksi
+  # source: null | demo | rtsp://user:pass@ip:554/Streaming/Channels/101 | 0
+  source: demo
   width: 1280
   height: 720
 
 audio:
-  enabled: true
+  enabled: false
   # 2 = Микрофон (Realtek). null = tizim default. Ro'yxat: python -c "import sounddevice as sd; print(sd.query_devices())"
-  device_index: 2
+  device_index: null
   sample_rate: 16000
   channels: 1
   # Gap aniqlash (VAD): energiya bo'yicha (pastroq = sezgirroq)

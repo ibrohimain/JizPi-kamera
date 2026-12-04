@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduVision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <p class="brand-name">EduVision</p>
+        <p class="brand-sub">Hybrid sessiya</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="btnStart" class="btn btn-primary" type="button">Start</button>
+      <button id="btnStop" class="btn btn-ghost" type="button" disabled>Stop</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage" aria-label="Kamera preview">
+      <div class="stage-frame">
+        <img id="preview" src="/api/stream.mjpg" alt="Jonli preview" />
+        <div id="stageBadge" class="stage-badge">idle</div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Sessiya holati">
+      <div class="panel-block">
+        <h2>Holat</h2>
+        <p id="statusLine" class="mono">idle</p>
+      </div>
+      <div class="panel-block">
+        <h2>Shaxslar</h2>
+        <div id="peopleList" class="people empty">Markazda yo‘q</div>
+      </div>
+      <div class="panel-block">
+        <h2>Audio</h2>
+        <p id="audioLine" class="mono">—</p>
+        <div class="meter" aria-hidden="true"><span id="audioBar"></span></div>
+      </div>
+      <div class="panel-block grow">
+        <h2>Nutq / hisobot</h2>
+        <div id="log" class="log" role="log"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <span id="footMeta">Tayyor</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
