@@ -8,7 +8,7 @@ from typing import Any
 
 import cv2
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.config_loader import load_config
@@ -227,6 +227,22 @@ def stream_mjpg() -> StreamingResponse:
     return StreamingResponse(
         _mjpeg_generator(),
         media_type="multipart/x-mixed-replace; boundary=frame",
+    )
+
+
+@app.get("/api/snapshot.jpg")
+def snapshot_jpg() -> Response:
+    frame = _engine.get_preview_bgr()
+    if frame is None:
+        frame = np_placeholder()
+    small = cv2.resize(frame, (960, 540))
+    ok, buf = cv2.imencode(".jpg", small, [int(cv2.IMWRITE_JPEG_QUALITY), 78])
+    if not ok:
+        raise HTTPException(500, "Snapshot yaratilmadi")
+    return Response(
+        content=buf.tobytes(),
+        media_type="image/jpeg",
+        headers={"Cache-Control": "no-store, no-cache, must-revalidate"},
     )
 
 
